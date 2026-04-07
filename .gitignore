@@ -1,0 +1,18 @@
+# API keys — never commit plaintext secrets
+# .env_encrypted (underscore) IS committed — it is the safe encrypted copy
+.env
+.env.encrypted
+
+# Auto-generated suite notebook — regenerate with: python merge_suite.py
+suite.ipynb
+
+# Scraped data files — not committed (regenerate by running the aggregate notebook)
+data/
+
+# Temporary QCEW zip
+qcew_annual.zip
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
