@@ -6,9 +6,6 @@
 # Auto-generated suite notebook — regenerate with: python merge_suite.py
 suite.ipynb
 
-# Scraped data files — not committed (regenerate by running the aggregate notebook)
-data/
-
 # Temporary QCEW zip
 qcew_annual.zip
 

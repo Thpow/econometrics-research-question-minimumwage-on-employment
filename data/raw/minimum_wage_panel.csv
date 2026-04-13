@@ -1,0 +1,1225 @@
+state,year,state_min_wage,above_federal
+Alabama,2000,7.25,0
+Alabama,2001,7.25,0
+Alabama,2002,7.25,0
+Alabama,2003,7.25,0
+Alabama,2004,7.25,0
+Alabama,2005,7.25,0
+Alabama,2006,7.25,0
+Alabama,2007,7.25,0
+Alabama,2008,7.25,0
+Alabama,2009,7.25,0
+Alabama,2010,7.25,0
+Alabama,2011,7.25,0
+Alabama,2012,7.25,0
+Alabama,2013,7.25,0
+Alabama,2014,7.25,0
+Alabama,2015,7.25,0
+Alabama,2016,7.25,0
+Alabama,2017,7.25,0
+Alabama,2018,7.25,0
+Alabama,2019,7.25,0
+Alabama,2020,7.25,0
+Alabama,2021,7.25,0
+Alabama,2022,7.25,0
+Alabama,2023,7.25,0
+Alaska,2000,7.25,0
+Alaska,2001,7.25,0
+Alaska,2002,7.25,0
+Alaska,2003,7.25,0
+Alaska,2004,7.25,0
+Alaska,2005,7.25,0
+Alaska,2006,7.25,0
+Alaska,2007,7.25,0
+Alaska,2008,7.25,0
+Alaska,2009,7.25,0
+Alaska,2010,7.25,0
+Alaska,2011,7.25,0
+Alaska,2012,7.25,0
+Alaska,2013,7.25,0
+Alaska,2014,7.25,0
+Alaska,2015,7.25,0
+Alaska,2016,7.25,0
+Alaska,2017,7.25,0
+Alaska,2018,7.25,0
+Alaska,2019,9.89,1
+Alaska,2020,10.19,1
+Alaska,2021,10.34,1
+Alaska,2022,10.34,1
+Alaska,2023,10.85,1
+Arizona,2000,7.25,0
+Arizona,2001,7.25,0
+Arizona,2002,7.25,0
+Arizona,2003,7.25,0
+Arizona,2004,7.25,0
+Arizona,2005,7.25,0
+Arizona,2006,7.25,0
+Arizona,2007,7.25,0
+Arizona,2008,7.25,0
+Arizona,2009,7.25,0
+Arizona,2010,7.25,0
+Arizona,2011,7.25,0
+Arizona,2012,7.25,0
+Arizona,2013,7.25,0
+Arizona,2014,7.25,0
+Arizona,2015,7.25,0
+Arizona,2016,7.25,0
+Arizona,2017,7.25,0
+Arizona,2018,7.25,0
+Arizona,2019,11.0,1
+Arizona,2020,12.0,1
+Arizona,2021,12.15,1
+Arizona,2022,12.8,1
+Arizona,2023,13.85,1
+Arkansas,2000,7.25,0
+Arkansas,2001,7.25,0
+Arkansas,2002,7.25,0
+Arkansas,2003,7.25,0
+Arkansas,2004,7.25,0
+Arkansas,2005,7.25,0
+Arkansas,2006,7.25,0
+Arkansas,2007,7.25,0
+Arkansas,2008,7.25,0
+Arkansas,2009,7.25,0
+Arkansas,2010,7.25,0
+Arkansas,2011,7.25,0
+Arkansas,2012,7.25,0
+Arkansas,2013,7.25,0
+Arkansas,2014,7.25,0
+Arkansas,2015,7.25,0
+Arkansas,2016,7.25,0
+Arkansas,2017,7.25,0
+Arkansas,2018,7.25,0
+Arkansas,2019,9.25,1
+Arkansas,2020,10.0,1
+Arkansas,2021,11.0,1
+Arkansas,2022,11.0,1
+Arkansas,2023,11.0,1
+California,2000,7.25,0
+California,2001,7.25,0
+California,2002,7.25,0
+California,2003,7.25,0
+California,2004,7.25,0
+California,2005,7.25,0
+California,2006,7.25,0
+California,2007,7.25,0
+California,2008,7.25,0
+California,2009,7.25,0
+California,2010,7.25,0
+California,2011,7.25,0
+California,2012,7.25,0
+California,2013,7.25,0
+California,2014,7.25,0
+California,2015,7.25,0
+California,2016,7.25,0
+California,2017,7.25,0
+California,2018,7.25,0
+California,2019,12.0,1
+California,2020,13.0,1
+California,2021,14.0,1
+California,2022,15.0,1
+California,2023,15.5,1
+Colorado,2000,7.25,0
+Colorado,2001,7.25,0
+Colorado,2002,7.25,0
+Colorado,2003,7.25,0
+Colorado,2004,7.25,0
+Colorado,2005,7.25,0
+Colorado,2006,7.25,0
+Colorado,2007,7.25,0
+Colorado,2008,7.25,0
+Colorado,2009,7.25,0
+Colorado,2010,7.25,0
+Colorado,2011,7.25,0
+Colorado,2012,7.25,0
+Colorado,2013,7.25,0
+Colorado,2014,7.25,0
+Colorado,2015,7.25,0
+Colorado,2016,7.25,0
+Colorado,2017,7.25,0
+Colorado,2018,7.25,0
+Colorado,2019,11.1,1
+Colorado,2020,12.0,1
+Colorado,2021,12.32,1
+Colorado,2022,12.56,1
+Colorado,2023,13.65,1
+Connecticut,2000,7.25,0
+Connecticut,2001,7.25,0
+Connecticut,2002,7.25,0
+Connecticut,2003,7.25,0
+Connecticut,2004,7.25,0
+Connecticut,2005,7.25,0
+Connecticut,2006,7.25,0
+Connecticut,2007,7.25,0
+Connecticut,2008,7.25,0
+Connecticut,2009,7.25,0
+Connecticut,2010,7.25,0
+Connecticut,2011,7.25,0
+Connecticut,2012,7.25,0
+Connecticut,2013,7.25,0
+Connecticut,2014,7.25,0
+Connecticut,2015,7.25,0
+Connecticut,2016,7.25,0
+Connecticut,2017,7.25,0
+Connecticut,2018,7.25,0
+Connecticut,2019,11.0,1
+Connecticut,2020,12.0,1
+Connecticut,2021,13.0,1
+Connecticut,2022,14.0,1
+Connecticut,2023,15.0,1
+Delaware,2000,7.25,0
+Delaware,2001,7.25,0
+Delaware,2002,7.25,0
+Delaware,2003,7.25,0
+Delaware,2004,7.25,0
+Delaware,2005,7.25,0
+Delaware,2006,7.25,0
+Delaware,2007,7.25,0
+Delaware,2008,7.25,0
+Delaware,2009,7.25,0
+Delaware,2010,7.25,0
+Delaware,2011,7.25,0
+Delaware,2012,7.25,0
+Delaware,2013,7.25,0
+Delaware,2014,7.25,0
+Delaware,2015,7.25,0
+Delaware,2016,7.25,0
+Delaware,2017,7.25,0
+Delaware,2018,7.25,0
+Delaware,2019,8.75,1
+Delaware,2020,9.25,1
+Delaware,2021,9.25,1
+Delaware,2022,10.5,1
+Delaware,2023,11.75,1
+District Of Columbia,2000,7.25,0
+District Of Columbia,2001,7.25,0
+District Of Columbia,2002,7.25,0
+District Of Columbia,2003,7.25,0
+District Of Columbia,2004,7.25,0
+District Of Columbia,2005,7.25,0
+District Of Columbia,2006,7.25,0
+District Of Columbia,2007,7.25,0
+District Of Columbia,2008,7.25,0
+District Of Columbia,2009,7.25,0
+District Of Columbia,2010,7.25,0
+District Of Columbia,2011,7.25,0
+District Of Columbia,2012,7.25,0
+District Of Columbia,2013,7.25,0
+District Of Columbia,2014,7.25,0
+District Of Columbia,2015,7.25,0
+District Of Columbia,2016,7.25,0
+District Of Columbia,2017,7.25,0
+District Of Columbia,2018,7.25,0
+District Of Columbia,2019,7.25,0
+District Of Columbia,2020,7.25,0
+District Of Columbia,2021,7.25,0
+District Of Columbia,2022,7.25,0
+District Of Columbia,2023,7.25,0
+Florida,2000,7.25,0
+Florida,2001,7.25,0
+Florida,2002,7.25,0
+Florida,2003,7.25,0
+Florida,2004,7.25,0
+Florida,2005,7.25,0
+Florida,2006,7.25,0
+Florida,2007,7.25,0
+Florida,2008,7.25,0
+Florida,2009,7.25,0
+Florida,2010,7.25,0
+Florida,2011,7.25,0
+Florida,2012,7.25,0
+Florida,2013,7.25,0
+Florida,2014,7.25,0
+Florida,2015,7.25,0
+Florida,2016,7.25,0
+Florida,2017,7.25,0
+Florida,2018,7.25,0
+Florida,2019,8.46,1
+Florida,2020,8.56,1
+Florida,2021,10.0,1
+Florida,2022,11.0,1
+Florida,2023,12.0,1
+Georgia,2000,7.25,0
+Georgia,2001,7.25,0
+Georgia,2002,7.25,0
+Georgia,2003,7.25,0
+Georgia,2004,7.25,0
+Georgia,2005,7.25,0
+Georgia,2006,7.25,0
+Georgia,2007,7.25,0
+Georgia,2008,7.25,0
+Georgia,2009,7.25,0
+Georgia,2010,7.25,0
+Georgia,2011,7.25,0
+Georgia,2012,7.25,0
+Georgia,2013,7.25,0
+Georgia,2014,7.25,0
+Georgia,2015,7.25,0
+Georgia,2016,7.25,0
+Georgia,2017,7.25,0
+Georgia,2018,7.25,0
+Georgia,2019,7.25,0
+Georgia,2020,7.25,0
+Georgia,2021,7.25,0
+Georgia,2022,7.25,0
+Georgia,2023,7.25,0
+Hawaii,2000,7.25,0
+Hawaii,2001,7.25,0
+Hawaii,2002,7.25,0
+Hawaii,2003,7.25,0
+Hawaii,2004,7.25,0
+Hawaii,2005,7.25,0
+Hawaii,2006,7.25,0
+Hawaii,2007,7.25,0
+Hawaii,2008,7.25,0
+Hawaii,2009,7.25,0
+Hawaii,2010,7.25,0
+Hawaii,2011,7.25,0
+Hawaii,2012,7.25,0
+Hawaii,2013,7.25,0
+Hawaii,2014,7.25,0
+Hawaii,2015,7.25,0
+Hawaii,2016,7.25,0
+Hawaii,2017,7.25,0
+Hawaii,2018,7.25,0
+Hawaii,2019,10.1,1
+Hawaii,2020,10.1,1
+Hawaii,2021,10.1,1
+Hawaii,2022,10.1,1
+Hawaii,2023,12.0,1
+Idaho,2000,7.25,0
+Idaho,2001,7.25,0
+Idaho,2002,7.25,0
+Idaho,2003,7.25,0
+Idaho,2004,7.25,0
+Idaho,2005,7.25,0
+Idaho,2006,7.25,0
+Idaho,2007,7.25,0
+Idaho,2008,7.25,0
+Idaho,2009,7.25,0
+Idaho,2010,7.25,0
+Idaho,2011,7.25,0
+Idaho,2012,7.25,0
+Idaho,2013,7.25,0
+Idaho,2014,7.25,0
+Idaho,2015,7.25,0
+Idaho,2016,7.25,0
+Idaho,2017,7.25,0
+Idaho,2018,7.25,0
+Idaho,2019,7.25,0
+Idaho,2020,7.25,0
+Idaho,2021,7.25,0
+Idaho,2022,7.25,0
+Idaho,2023,7.25,0
+Illinois,2000,7.25,0
+Illinois,2001,7.25,0
+Illinois,2002,7.25,0
+Illinois,2003,7.25,0
+Illinois,2004,7.25,0
+Illinois,2005,7.25,0
+Illinois,2006,7.25,0
+Illinois,2007,7.25,0
+Illinois,2008,7.25,0
+Illinois,2009,7.25,0
+Illinois,2010,7.25,0
+Illinois,2011,7.25,0
+Illinois,2012,7.25,0
+Illinois,2013,7.25,0
+Illinois,2014,7.25,0
+Illinois,2015,7.25,0
+Illinois,2016,7.25,0
+Illinois,2017,7.25,0
+Illinois,2018,7.25,0
+Illinois,2019,9.25,1
+Illinois,2020,10.0,1
+Illinois,2021,11.0,1
+Illinois,2022,12.0,1
+Illinois,2023,13.0,1
+Indiana,2000,7.25,0
+Indiana,2001,7.25,0
+Indiana,2002,7.25,0
+Indiana,2003,7.25,0
+Indiana,2004,7.25,0
+Indiana,2005,7.25,0
+Indiana,2006,7.25,0
+Indiana,2007,7.25,0
+Indiana,2008,7.25,0
+Indiana,2009,7.25,0
+Indiana,2010,7.25,0
+Indiana,2011,7.25,0
+Indiana,2012,7.25,0
+Indiana,2013,7.25,0
+Indiana,2014,7.25,0
+Indiana,2015,7.25,0
+Indiana,2016,7.25,0
+Indiana,2017,7.25,0
+Indiana,2018,7.25,0
+Indiana,2019,7.25,0
+Indiana,2020,7.25,0
+Indiana,2021,7.25,0
+Indiana,2022,7.25,0
+Indiana,2023,7.25,0
+Iowa,2000,7.25,0
+Iowa,2001,7.25,0
+Iowa,2002,7.25,0
+Iowa,2003,7.25,0
+Iowa,2004,7.25,0
+Iowa,2005,7.25,0
+Iowa,2006,7.25,0
+Iowa,2007,7.25,0
+Iowa,2008,7.25,0
+Iowa,2009,7.25,0
+Iowa,2010,7.25,0
+Iowa,2011,7.25,0
+Iowa,2012,7.25,0
+Iowa,2013,7.25,0
+Iowa,2014,7.25,0
+Iowa,2015,7.25,0
+Iowa,2016,7.25,0
+Iowa,2017,7.25,0
+Iowa,2018,7.25,0
+Iowa,2019,7.25,0
+Iowa,2020,7.25,0
+Iowa,2021,7.25,0
+Iowa,2022,7.25,0
+Iowa,2023,7.25,0
+Kansas,2000,7.25,0
+Kansas,2001,7.25,0
+Kansas,2002,7.25,0
+Kansas,2003,7.25,0
+Kansas,2004,7.25,0
+Kansas,2005,7.25,0
+Kansas,2006,7.25,0
+Kansas,2007,7.25,0
+Kansas,2008,7.25,0
+Kansas,2009,7.25,0
+Kansas,2010,7.25,0
+Kansas,2011,7.25,0
+Kansas,2012,7.25,0
+Kansas,2013,7.25,0
+Kansas,2014,7.25,0
+Kansas,2015,7.25,0
+Kansas,2016,7.25,0
+Kansas,2017,7.25,0
+Kansas,2018,7.25,0
+Kansas,2019,7.25,0
+Kansas,2020,7.25,0
+Kansas,2021,7.25,0
+Kansas,2022,7.25,0
+Kansas,2023,7.25,0
+Kentucky,2000,7.25,0
+Kentucky,2001,7.25,0
+Kentucky,2002,7.25,0
+Kentucky,2003,7.25,0
+Kentucky,2004,7.25,0
+Kentucky,2005,7.25,0
+Kentucky,2006,7.25,0
+Kentucky,2007,7.25,0
+Kentucky,2008,7.25,0
+Kentucky,2009,7.25,0
+Kentucky,2010,7.25,0
+Kentucky,2011,7.25,0
+Kentucky,2012,7.25,0
+Kentucky,2013,7.25,0
+Kentucky,2014,7.25,0
+Kentucky,2015,7.25,0
+Kentucky,2016,7.25,0
+Kentucky,2017,7.25,0
+Kentucky,2018,7.25,0
+Kentucky,2019,7.25,0
+Kentucky,2020,7.25,0
+Kentucky,2021,7.25,0
+Kentucky,2022,7.25,0
+Kentucky,2023,7.25,0
+Louisiana,2000,7.25,0
+Louisiana,2001,7.25,0
+Louisiana,2002,7.25,0
+Louisiana,2003,7.25,0
+Louisiana,2004,7.25,0
+Louisiana,2005,7.25,0
+Louisiana,2006,7.25,0
+Louisiana,2007,7.25,0
+Louisiana,2008,7.25,0
+Louisiana,2009,7.25,0
+Louisiana,2010,7.25,0
+Louisiana,2011,7.25,0
+Louisiana,2012,7.25,0
+Louisiana,2013,7.25,0
+Louisiana,2014,7.25,0
+Louisiana,2015,7.25,0
+Louisiana,2016,7.25,0
+Louisiana,2017,7.25,0
+Louisiana,2018,7.25,0
+Louisiana,2019,7.25,0
+Louisiana,2020,7.25,0
+Louisiana,2021,7.25,0
+Louisiana,2022,7.25,0
+Louisiana,2023,7.25,0
+Maine,2000,7.25,0
+Maine,2001,7.25,0
+Maine,2002,7.25,0
+Maine,2003,7.25,0
+Maine,2004,7.25,0
+Maine,2005,7.25,0
+Maine,2006,7.25,0
+Maine,2007,7.25,0
+Maine,2008,7.25,0
+Maine,2009,7.25,0
+Maine,2010,7.25,0
+Maine,2011,7.25,0
+Maine,2012,7.25,0
+Maine,2013,7.25,0
+Maine,2014,7.25,0
+Maine,2015,7.25,0
+Maine,2016,7.25,0
+Maine,2017,7.25,0
+Maine,2018,7.25,0
+Maine,2019,11.0,1
+Maine,2020,12.0,1
+Maine,2021,12.15,1
+Maine,2022,12.75,1
+Maine,2023,13.8,1
+Maryland,2000,7.25,0
+Maryland,2001,7.25,0
+Maryland,2002,7.25,0
+Maryland,2003,7.25,0
+Maryland,2004,7.25,0
+Maryland,2005,7.25,0
+Maryland,2006,7.25,0
+Maryland,2007,7.25,0
+Maryland,2008,7.25,0
+Maryland,2009,7.25,0
+Maryland,2010,7.25,0
+Maryland,2011,7.25,0
+Maryland,2012,7.25,0
+Maryland,2013,7.25,0
+Maryland,2014,7.25,0
+Maryland,2015,7.25,0
+Maryland,2016,7.25,0
+Maryland,2017,7.25,0
+Maryland,2018,7.25,0
+Maryland,2019,10.1,1
+Maryland,2020,11.0,1
+Maryland,2021,11.75,1
+Maryland,2022,12.5,1
+Maryland,2023,13.25,1
+Massachusetts,2000,7.25,0
+Massachusetts,2001,7.25,0
+Massachusetts,2002,7.25,0
+Massachusetts,2003,7.25,0
+Massachusetts,2004,7.25,0
+Massachusetts,2005,7.25,0
+Massachusetts,2006,7.25,0
+Massachusetts,2007,7.25,0
+Massachusetts,2008,7.25,0
+Massachusetts,2009,7.25,0
+Massachusetts,2010,7.25,0
+Massachusetts,2011,7.25,0
+Massachusetts,2012,7.25,0
+Massachusetts,2013,7.25,0
+Massachusetts,2014,7.25,0
+Massachusetts,2015,7.25,0
+Massachusetts,2016,7.25,0
+Massachusetts,2017,7.25,0
+Massachusetts,2018,7.25,0
+Massachusetts,2019,12.0,1
+Massachusetts,2020,12.75,1
+Massachusetts,2021,13.5,1
+Massachusetts,2022,14.25,1
+Massachusetts,2023,15.0,1
+Michigan,2000,7.25,0
+Michigan,2001,7.25,0
+Michigan,2002,7.25,0
+Michigan,2003,7.25,0
+Michigan,2004,7.25,0
+Michigan,2005,7.25,0
+Michigan,2006,7.25,0
+Michigan,2007,7.25,0
+Michigan,2008,7.25,0
+Michigan,2009,7.25,0
+Michigan,2010,7.25,0
+Michigan,2011,7.25,0
+Michigan,2012,7.25,0
+Michigan,2013,7.25,0
+Michigan,2014,7.25,0
+Michigan,2015,7.25,0
+Michigan,2016,7.25,0
+Michigan,2017,7.25,0
+Michigan,2018,7.25,0
+Michigan,2019,9.45,1
+Michigan,2020,9.65,1
+Michigan,2021,9.65,1
+Michigan,2022,9.87,1
+Michigan,2023,10.1,1
+Minnesota,2000,7.25,0
+Minnesota,2001,7.25,0
+Minnesota,2002,7.25,0
+Minnesota,2003,7.25,0
+Minnesota,2004,7.25,0
+Minnesota,2005,7.25,0
+Minnesota,2006,7.25,0
+Minnesota,2007,7.25,0
+Minnesota,2008,7.25,0
+Minnesota,2009,7.25,0
+Minnesota,2010,7.25,0
+Minnesota,2011,7.25,0
+Minnesota,2012,7.25,0
+Minnesota,2013,7.25,0
+Minnesota,2014,7.25,0
+Minnesota,2015,7.25,0
+Minnesota,2016,7.25,0
+Minnesota,2017,7.25,0
+Minnesota,2018,7.25,0
+Minnesota,2019,9.86,1
+Minnesota,2020,10.0,1
+Minnesota,2021,10.08,1
+Minnesota,2022,10.33,1
+Minnesota,2023,10.59,1
+Mississippi,2000,7.25,0
+Mississippi,2001,7.25,0
+Mississippi,2002,7.25,0
+Mississippi,2003,7.25,0
+Mississippi,2004,7.25,0
+Mississippi,2005,7.25,0
+Mississippi,2006,7.25,0
+Mississippi,2007,7.25,0
+Mississippi,2008,7.25,0
+Mississippi,2009,7.25,0
+Mississippi,2010,7.25,0
+Mississippi,2011,7.25,0
+Mississippi,2012,7.25,0
+Mississippi,2013,7.25,0
+Mississippi,2014,7.25,0
+Mississippi,2015,7.25,0
+Mississippi,2016,7.25,0
+Mississippi,2017,7.25,0
+Mississippi,2018,7.25,0
+Mississippi,2019,7.25,0
+Mississippi,2020,7.25,0
+Mississippi,2021,7.25,0
+Mississippi,2022,7.25,0
+Mississippi,2023,7.25,0
+Missouri,2000,7.25,0
+Missouri,2001,7.25,0
+Missouri,2002,7.25,0
+Missouri,2003,7.25,0
+Missouri,2004,7.25,0
+Missouri,2005,7.25,0
+Missouri,2006,7.25,0
+Missouri,2007,7.25,0
+Missouri,2008,7.25,0
+Missouri,2009,7.25,0
+Missouri,2010,7.25,0
+Missouri,2011,7.25,0
+Missouri,2012,7.25,0
+Missouri,2013,7.25,0
+Missouri,2014,7.25,0
+Missouri,2015,7.25,0
+Missouri,2016,7.25,0
+Missouri,2017,7.25,0
+Missouri,2018,7.25,0
+Missouri,2019,8.6,1
+Missouri,2020,9.45,1
+Missouri,2021,10.3,1
+Missouri,2022,11.15,1
+Missouri,2023,12.0,1
+Montana,2000,7.25,0
+Montana,2001,7.25,0
+Montana,2002,7.25,0
+Montana,2003,7.25,0
+Montana,2004,7.25,0
+Montana,2005,7.25,0
+Montana,2006,7.25,0
+Montana,2007,7.25,0
+Montana,2008,7.25,0
+Montana,2009,7.25,0
+Montana,2010,7.25,0
+Montana,2011,7.25,0
+Montana,2012,7.25,0
+Montana,2013,7.25,0
+Montana,2014,7.25,0
+Montana,2015,7.25,0
+Montana,2016,7.25,0
+Montana,2017,7.25,0
+Montana,2018,7.25,0
+Montana,2019,8.5,1
+Montana,2020,8.65,1
+Montana,2021,8.75,1
+Montana,2022,9.2,1
+Montana,2023,9.95,1
+Nebraska,2000,7.25,0
+Nebraska,2001,7.25,0
+Nebraska,2002,7.25,0
+Nebraska,2003,7.25,0
+Nebraska,2004,7.25,0
+Nebraska,2005,7.25,0
+Nebraska,2006,7.25,0
+Nebraska,2007,7.25,0
+Nebraska,2008,7.25,0
+Nebraska,2009,7.25,0
+Nebraska,2010,7.25,0
+Nebraska,2011,7.25,0
+Nebraska,2012,7.25,0
+Nebraska,2013,7.25,0
+Nebraska,2014,7.25,0
+Nebraska,2015,7.25,0
+Nebraska,2016,7.25,0
+Nebraska,2017,7.25,0
+Nebraska,2018,7.25,0
+Nebraska,2019,9.0,1
+Nebraska,2020,9.0,1
+Nebraska,2021,9.0,1
+Nebraska,2022,9.0,1
+Nebraska,2023,10.5,1
+Nevada,2000,7.25,0
+Nevada,2001,7.25,0
+Nevada,2002,7.25,0
+Nevada,2003,7.25,0
+Nevada,2004,7.25,0
+Nevada,2005,7.25,0
+Nevada,2006,7.25,0
+Nevada,2007,7.25,0
+Nevada,2008,7.25,0
+Nevada,2009,7.25,0
+Nevada,2010,7.25,0
+Nevada,2011,7.25,0
+Nevada,2012,7.25,0
+Nevada,2013,7.25,0
+Nevada,2014,7.25,0
+Nevada,2015,7.25,0
+Nevada,2016,7.25,0
+Nevada,2017,7.25,0
+Nevada,2018,7.25,0
+Nevada,2019,8.25,1
+Nevada,2020,9.0,1
+Nevada,2021,9.75,1
+Nevada,2022,10.5,1
+Nevada,2023,11.25,1
+New Hampshire,2000,7.25,0
+New Hampshire,2001,7.25,0
+New Hampshire,2002,7.25,0
+New Hampshire,2003,7.25,0
+New Hampshire,2004,7.25,0
+New Hampshire,2005,7.25,0
+New Hampshire,2006,7.25,0
+New Hampshire,2007,7.25,0
+New Hampshire,2008,7.25,0
+New Hampshire,2009,7.25,0
+New Hampshire,2010,7.25,0
+New Hampshire,2011,7.25,0
+New Hampshire,2012,7.25,0
+New Hampshire,2013,7.25,0
+New Hampshire,2014,7.25,0
+New Hampshire,2015,7.25,0
+New Hampshire,2016,7.25,0
+New Hampshire,2017,7.25,0
+New Hampshire,2018,7.25,0
+New Hampshire,2019,7.25,0
+New Hampshire,2020,7.25,0
+New Hampshire,2021,7.25,0
+New Hampshire,2022,7.25,0
+New Hampshire,2023,7.25,0
+New Jersey,2000,7.25,0
+New Jersey,2001,7.25,0
+New Jersey,2002,7.25,0
+New Jersey,2003,7.25,0
+New Jersey,2004,7.25,0
+New Jersey,2005,7.25,0
+New Jersey,2006,7.25,0
+New Jersey,2007,7.25,0
+New Jersey,2008,7.25,0
+New Jersey,2009,7.25,0
+New Jersey,2010,7.25,0
+New Jersey,2011,7.25,0
+New Jersey,2012,7.25,0
+New Jersey,2013,7.25,0
+New Jersey,2014,7.25,0
+New Jersey,2015,7.25,0
+New Jersey,2016,7.25,0
+New Jersey,2017,7.25,0
+New Jersey,2018,7.25,0
+New Jersey,2019,10.0,1
+New Jersey,2020,11.0,1
+New Jersey,2021,12.0,1
+New Jersey,2022,13.0,1
+New Jersey,2023,14.13,1
+New Mexico,2000,7.25,0
+New Mexico,2001,7.25,0
+New Mexico,2002,7.25,0
+New Mexico,2003,7.25,0
+New Mexico,2004,7.25,0
+New Mexico,2005,7.25,0
+New Mexico,2006,7.25,0
+New Mexico,2007,7.25,0
+New Mexico,2008,7.25,0
+New Mexico,2009,7.25,0
+New Mexico,2010,7.25,0
+New Mexico,2011,7.25,0
+New Mexico,2012,7.25,0
+New Mexico,2013,7.25,0
+New Mexico,2014,7.25,0
+New Mexico,2015,7.25,0
+New Mexico,2016,7.25,0
+New Mexico,2017,7.25,0
+New Mexico,2018,7.25,0
+New Mexico,2019,7.5,1
+New Mexico,2020,9.0,1
+New Mexico,2021,10.5,1
+New Mexico,2022,11.5,1
+New Mexico,2023,12.0,1
+New York,2000,7.25,0
+New York,2001,7.25,0
+New York,2002,7.25,0
+New York,2003,7.25,0
+New York,2004,7.25,0
+New York,2005,7.25,0
+New York,2006,7.25,0
+New York,2007,7.25,0
+New York,2008,7.25,0
+New York,2009,7.25,0
+New York,2010,7.25,0
+New York,2011,7.25,0
+New York,2012,7.25,0
+New York,2013,7.25,0
+New York,2014,7.25,0
+New York,2015,7.25,0
+New York,2016,7.25,0
+New York,2017,7.25,0
+New York,2018,7.25,0
+New York,2019,11.1,1
+New York,2020,11.8,1
+New York,2021,12.5,1
+New York,2022,13.2,1
+New York,2023,14.2,1
+North Carolina,2000,7.25,0
+North Carolina,2001,7.25,0
+North Carolina,2002,7.25,0
+North Carolina,2003,7.25,0
+North Carolina,2004,7.25,0
+North Carolina,2005,7.25,0
+North Carolina,2006,7.25,0
+North Carolina,2007,7.25,0
+North Carolina,2008,7.25,0
+North Carolina,2009,7.25,0
+North Carolina,2010,7.25,0
+North Carolina,2011,7.25,0
+North Carolina,2012,7.25,0
+North Carolina,2013,7.25,0
+North Carolina,2014,7.25,0
+North Carolina,2015,7.25,0
+North Carolina,2016,7.25,0
+North Carolina,2017,7.25,0
+North Carolina,2018,7.25,0
+North Carolina,2019,7.25,0
+North Carolina,2020,7.25,0
+North Carolina,2021,7.25,0
+North Carolina,2022,7.25,0
+North Carolina,2023,7.25,0
+North Dakota,2000,7.25,0
+North Dakota,2001,7.25,0
+North Dakota,2002,7.25,0
+North Dakota,2003,7.25,0
+North Dakota,2004,7.25,0
+North Dakota,2005,7.25,0
+North Dakota,2006,7.25,0
+North Dakota,2007,7.25,0
+North Dakota,2008,7.25,0
+North Dakota,2009,7.25,0
+North Dakota,2010,7.25,0
+North Dakota,2011,7.25,0
+North Dakota,2012,7.25,0
+North Dakota,2013,7.25,0
+North Dakota,2014,7.25,0
+North Dakota,2015,7.25,0
+North Dakota,2016,7.25,0
+North Dakota,2017,7.25,0
+North Dakota,2018,7.25,0
+North Dakota,2019,7.25,0
+North Dakota,2020,7.25,0
+North Dakota,2021,7.25,0
+North Dakota,2022,7.25,0
+North Dakota,2023,7.25,0
+Ohio,2000,7.25,0
+Ohio,2001,7.25,0
+Ohio,2002,7.25,0
+Ohio,2003,7.25,0
+Ohio,2004,7.25,0
+Ohio,2005,7.25,0
+Ohio,2006,7.25,0
+Ohio,2007,7.25,0
+Ohio,2008,7.25,0
+Ohio,2009,7.25,0
+Ohio,2010,7.25,0
+Ohio,2011,7.25,0
+Ohio,2012,7.25,0
+Ohio,2013,7.25,0
+Ohio,2014,7.25,0
+Ohio,2015,7.25,0
+Ohio,2016,7.25,0
+Ohio,2017,7.25,0
+Ohio,2018,7.25,0
+Ohio,2019,8.55,1
+Ohio,2020,8.7,1
+Ohio,2021,8.8,1
+Ohio,2022,9.3,1
+Ohio,2023,10.1,1
+Oklahoma,2000,7.25,0
+Oklahoma,2001,7.25,0
+Oklahoma,2002,7.25,0
+Oklahoma,2003,7.25,0
+Oklahoma,2004,7.25,0
+Oklahoma,2005,7.25,0
+Oklahoma,2006,7.25,0
+Oklahoma,2007,7.25,0
+Oklahoma,2008,7.25,0
+Oklahoma,2009,7.25,0
+Oklahoma,2010,7.25,0
+Oklahoma,2011,7.25,0
+Oklahoma,2012,7.25,0
+Oklahoma,2013,7.25,0
+Oklahoma,2014,7.25,0
+Oklahoma,2015,7.25,0
+Oklahoma,2016,7.25,0
+Oklahoma,2017,7.25,0
+Oklahoma,2018,7.25,0
+Oklahoma,2019,7.25,0
+Oklahoma,2020,7.25,0
+Oklahoma,2021,7.25,0
+Oklahoma,2022,7.25,0
+Oklahoma,2023,7.25,0
+Oregon,2000,7.25,0
+Oregon,2001,7.25,0
+Oregon,2002,7.25,0
+Oregon,2003,7.25,0
+Oregon,2004,7.25,0
+Oregon,2005,7.25,0
+Oregon,2006,7.25,0
+Oregon,2007,7.25,0
+Oregon,2008,7.25,0
+Oregon,2009,7.25,0
+Oregon,2010,7.25,0
+Oregon,2011,7.25,0
+Oregon,2012,7.25,0
+Oregon,2013,7.25,0
+Oregon,2014,7.25,0
+Oregon,2015,7.25,0
+Oregon,2016,7.25,0
+Oregon,2017,7.25,0
+Oregon,2018,7.25,0
+Oregon,2019,11.25,1
+Oregon,2020,12.0,1
+Oregon,2021,12.75,1
+Oregon,2022,13.5,1
+Oregon,2023,14.2,1
+Pennsylvania,2000,7.25,0
+Pennsylvania,2001,7.25,0
+Pennsylvania,2002,7.25,0
+Pennsylvania,2003,7.25,0
+Pennsylvania,2004,7.25,0
+Pennsylvania,2005,7.25,0
+Pennsylvania,2006,7.25,0
+Pennsylvania,2007,7.25,0
+Pennsylvania,2008,7.25,0
+Pennsylvania,2009,7.25,0
+Pennsylvania,2010,7.25,0
+Pennsylvania,2011,7.25,0
+Pennsylvania,2012,7.25,0
+Pennsylvania,2013,7.25,0
+Pennsylvania,2014,7.25,0
+Pennsylvania,2015,7.25,0
+Pennsylvania,2016,7.25,0
+Pennsylvania,2017,7.25,0
+Pennsylvania,2018,7.25,0
+Pennsylvania,2019,7.25,0
+Pennsylvania,2020,7.25,0
+Pennsylvania,2021,7.25,0
+Pennsylvania,2022,7.25,0
+Pennsylvania,2023,7.25,0
+Rhode Island,2000,7.25,0
+Rhode Island,2001,7.25,0
+Rhode Island,2002,7.25,0
+Rhode Island,2003,7.25,0
+Rhode Island,2004,7.25,0
+Rhode Island,2005,7.25,0
+Rhode Island,2006,7.25,0
+Rhode Island,2007,7.25,0
+Rhode Island,2008,7.25,0
+Rhode Island,2009,7.25,0
+Rhode Island,2010,7.25,0
+Rhode Island,2011,7.25,0
+Rhode Island,2012,7.25,0
+Rhode Island,2013,7.25,0
+Rhode Island,2014,7.25,0
+Rhode Island,2015,7.25,0
+Rhode Island,2016,7.25,0
+Rhode Island,2017,7.25,0
+Rhode Island,2018,7.25,0
+Rhode Island,2019,10.5,1
+Rhode Island,2020,11.5,1
+Rhode Island,2021,11.5,1
+Rhode Island,2022,12.25,1
+Rhode Island,2023,13.0,1
+South Carolina,2000,7.25,0
+South Carolina,2001,7.25,0
+South Carolina,2002,7.25,0
+South Carolina,2003,7.25,0
+South Carolina,2004,7.25,0
+South Carolina,2005,7.25,0
+South Carolina,2006,7.25,0
+South Carolina,2007,7.25,0
+South Carolina,2008,7.25,0
+South Carolina,2009,7.25,0
+South Carolina,2010,7.25,0
+South Carolina,2011,7.25,0
+South Carolina,2012,7.25,0
+South Carolina,2013,7.25,0
+South Carolina,2014,7.25,0
+South Carolina,2015,7.25,0
+South Carolina,2016,7.25,0
+South Carolina,2017,7.25,0
+South Carolina,2018,7.25,0
+South Carolina,2019,7.25,0
+South Carolina,2020,7.25,0
+South Carolina,2021,7.25,0
+South Carolina,2022,7.25,0
+South Carolina,2023,7.25,0
+South Dakota,2000,7.25,0
+South Dakota,2001,7.25,0
+South Dakota,2002,7.25,0
+South Dakota,2003,7.25,0
+South Dakota,2004,7.25,0
+South Dakota,2005,7.25,0
+South Dakota,2006,7.25,0
+South Dakota,2007,7.25,0
+South Dakota,2008,7.25,0
+South Dakota,2009,7.25,0
+South Dakota,2010,7.25,0
+South Dakota,2011,7.25,0
+South Dakota,2012,7.25,0
+South Dakota,2013,7.25,0
+South Dakota,2014,7.25,0
+South Dakota,2015,7.25,0
+South Dakota,2016,7.25,0
+South Dakota,2017,7.25,0
+South Dakota,2018,7.25,0
+South Dakota,2019,9.1,1
+South Dakota,2020,9.3,1
+South Dakota,2021,9.45,1
+South Dakota,2022,9.95,1
+South Dakota,2023,10.8,1
+Tennessee,2000,7.25,0
+Tennessee,2001,7.25,0
+Tennessee,2002,7.25,0
+Tennessee,2003,7.25,0
+Tennessee,2004,7.25,0
+Tennessee,2005,7.25,0
+Tennessee,2006,7.25,0
+Tennessee,2007,7.25,0
+Tennessee,2008,7.25,0
+Tennessee,2009,7.25,0
+Tennessee,2010,7.25,0
+Tennessee,2011,7.25,0
+Tennessee,2012,7.25,0
+Tennessee,2013,7.25,0
+Tennessee,2014,7.25,0
+Tennessee,2015,7.25,0
+Tennessee,2016,7.25,0
+Tennessee,2017,7.25,0
+Tennessee,2018,7.25,0
+Tennessee,2019,7.25,0
+Tennessee,2020,7.25,0
+Tennessee,2021,7.25,0
+Tennessee,2022,7.25,0
+Tennessee,2023,7.25,0
+Texas,2000,7.25,0
+Texas,2001,7.25,0
+Texas,2002,7.25,0
+Texas,2003,7.25,0
+Texas,2004,7.25,0
+Texas,2005,7.25,0
+Texas,2006,7.25,0
+Texas,2007,7.25,0
+Texas,2008,7.25,0
+Texas,2009,7.25,0
+Texas,2010,7.25,0
+Texas,2011,7.25,0
+Texas,2012,7.25,0
+Texas,2013,7.25,0
+Texas,2014,7.25,0
+Texas,2015,7.25,0
+Texas,2016,7.25,0
+Texas,2017,7.25,0
+Texas,2018,7.25,0
+Texas,2019,7.25,0
+Texas,2020,7.25,0
+Texas,2021,7.25,0
+Texas,2022,7.25,0
+Texas,2023,7.25,0
+Utah,2000,7.25,0
+Utah,2001,7.25,0
+Utah,2002,7.25,0
+Utah,2003,7.25,0
+Utah,2004,7.25,0
+Utah,2005,7.25,0
+Utah,2006,7.25,0
+Utah,2007,7.25,0
+Utah,2008,7.25,0
+Utah,2009,7.25,0
+Utah,2010,7.25,0
+Utah,2011,7.25,0
+Utah,2012,7.25,0
+Utah,2013,7.25,0
+Utah,2014,7.25,0
+Utah,2015,7.25,0
+Utah,2016,7.25,0
+Utah,2017,7.25,0
+Utah,2018,7.25,0
+Utah,2019,7.25,0
+Utah,2020,7.25,0
+Utah,2021,7.25,0
+Utah,2022,7.25,0
+Utah,2023,7.25,0
+Vermont,2000,7.25,0
+Vermont,2001,7.25,0
+Vermont,2002,7.25,0
+Vermont,2003,7.25,0
+Vermont,2004,7.25,0
+Vermont,2005,7.25,0
+Vermont,2006,7.25,0
+Vermont,2007,7.25,0
+Vermont,2008,7.25,0
+Vermont,2009,7.25,0
+Vermont,2010,7.25,0
+Vermont,2011,7.25,0
+Vermont,2012,7.25,0
+Vermont,2013,7.25,0
+Vermont,2014,7.25,0
+Vermont,2015,7.25,0
+Vermont,2016,7.25,0
+Vermont,2017,7.25,0
+Vermont,2018,7.25,0
+Vermont,2019,10.78,1
+Vermont,2020,10.96,1
+Vermont,2021,11.75,1
+Vermont,2022,12.55,1
+Vermont,2023,13.18,1
+Virginia,2000,7.25,0
+Virginia,2001,7.25,0
+Virginia,2002,7.25,0
+Virginia,2003,7.25,0
+Virginia,2004,7.25,0
+Virginia,2005,7.25,0
+Virginia,2006,7.25,0
+Virginia,2007,7.25,0
+Virginia,2008,7.25,0
+Virginia,2009,7.25,0
+Virginia,2010,7.25,0
+Virginia,2011,7.25,0
+Virginia,2012,7.25,0
+Virginia,2013,7.25,0
+Virginia,2014,7.25,0
+Virginia,2015,7.25,0
+Virginia,2016,7.25,0
+Virginia,2017,7.25,0
+Virginia,2018,7.25,0
+Virginia,2019,7.25,0
+Virginia,2020,7.25,0
+Virginia,2021,9.5,1
+Virginia,2022,11.0,1
+Virginia,2023,12.0,1
+Washington,2000,7.25,0
+Washington,2001,7.25,0
+Washington,2002,7.25,0
+Washington,2003,7.25,0
+Washington,2004,7.25,0
+Washington,2005,7.25,0
+Washington,2006,7.25,0
+Washington,2007,7.25,0
+Washington,2008,7.25,0
+Washington,2009,7.25,0
+Washington,2010,7.25,0
+Washington,2011,7.25,0
+Washington,2012,7.25,0
+Washington,2013,7.25,0
+Washington,2014,7.25,0
+Washington,2015,7.25,0
+Washington,2016,7.25,0
+Washington,2017,7.25,0
+Washington,2018,7.25,0
+Washington,2019,12.0,1
+Washington,2020,13.5,1
+Washington,2021,13.69,1
+Washington,2022,14.49,1
+Washington,2023,15.74,1
+West Virginia,2000,7.25,0
+West Virginia,2001,7.25,0
+West Virginia,2002,7.25,0
+West Virginia,2003,7.25,0
+West Virginia,2004,7.25,0
+West Virginia,2005,7.25,0
+West Virginia,2006,7.25,0
+West Virginia,2007,7.25,0
+West Virginia,2008,7.25,0
+West Virginia,2009,7.25,0
+West Virginia,2010,7.25,0
+West Virginia,2011,7.25,0
+West Virginia,2012,7.25,0
+West Virginia,2013,7.25,0
+West Virginia,2014,7.25,0
+West Virginia,2015,7.25,0
+West Virginia,2016,7.25,0
+West Virginia,2017,7.25,0
+West Virginia,2018,7.25,0
+West Virginia,2019,8.75,1
+West Virginia,2020,8.75,1
+West Virginia,2021,8.75,1
+West Virginia,2022,8.75,1
+West Virginia,2023,8.75,1
+Wisconsin,2000,7.25,0
+Wisconsin,2001,7.25,0
+Wisconsin,2002,7.25,0
+Wisconsin,2003,7.25,0
+Wisconsin,2004,7.25,0
+Wisconsin,2005,7.25,0
+Wisconsin,2006,7.25,0
+Wisconsin,2007,7.25,0
+Wisconsin,2008,7.25,0
+Wisconsin,2009,7.25,0
+Wisconsin,2010,7.25,0
+Wisconsin,2011,7.25,0
+Wisconsin,2012,7.25,0
+Wisconsin,2013,7.25,0
+Wisconsin,2014,7.25,0
+Wisconsin,2015,7.25,0
+Wisconsin,2016,7.25,0
+Wisconsin,2017,7.25,0
+Wisconsin,2018,7.25,0
+Wisconsin,2019,7.25,0
+Wisconsin,2020,7.25,0
+Wisconsin,2021,7.25,0
+Wisconsin,2022,7.25,0
+Wisconsin,2023,7.25,0
+Wyoming,2000,7.25,0
+Wyoming,2001,7.25,0
+Wyoming,2002,7.25,0
+Wyoming,2003,7.25,0
+Wyoming,2004,7.25,0
+Wyoming,2005,7.25,0
+Wyoming,2006,7.25,0
+Wyoming,2007,7.25,0
+Wyoming,2008,7.25,0
+Wyoming,2009,7.25,0
+Wyoming,2010,7.25,0
+Wyoming,2011,7.25,0
+Wyoming,2012,7.25,0
+Wyoming,2013,7.25,0
+Wyoming,2014,7.25,0
+Wyoming,2015,7.25,0
+Wyoming,2016,7.25,0
+Wyoming,2017,7.25,0
+Wyoming,2018,7.25,0
+Wyoming,2019,7.25,0
+Wyoming,2020,7.25,0
+Wyoming,2021,7.25,0
+Wyoming,2022,7.25,0
+Wyoming,2023,7.25,0

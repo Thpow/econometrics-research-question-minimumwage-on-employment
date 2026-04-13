@@ -1,0 +1,1225 @@
+state,year,gdp_millions
+Alabama,2000,120522.6
+Alabama,2001,123534.5
+Alabama,2002,128380.9
+Alabama,2003,135212.6
+Alabama,2004,148379.1
+Alabama,2005,158677.3
+Alabama,2006,166048.2
+Alabama,2007,172247.0
+Alabama,2008,174665.6
+Alabama,2009,170876.5
+Alabama,2010,177510.7
+Alabama,2011,182896.7
+Alabama,2012,188280.7
+Alabama,2013,193981.5
+Alabama,2014,197064.4
+Alabama,2015,203113.3
+Alabama,2016,208824.3
+Alabama,2017,216615.5
+Alabama,2018,226263.8
+Alabama,2019,234798.2
+Alabama,2020,235859.0
+Alabama,2021,260325.0
+Alabama,2022,286873.3
+Alabama,2023,309543.8
+Alaska,2000,26934.0
+Alaska,2001,28660.9
+Alaska,2002,29884.5
+Alaska,2003,32115.8
+Alaska,2004,35389.5
+Alaska,2005,40459.9
+Alaska,2006,44951.7
+Alaska,2007,49456.4
+Alaska,2008,55246.7
+Alaska,2009,50165.9
+Alaska,2010,53654.0
+Alaska,2011,56912.3
+Alaska,2012,58320.7
+Alaska,2013,57533.0
+Alaska,2014,56587.4
+Alaska,2015,51574.2
+Alaska,2016,51121.8
+Alaska,2017,53550.9
+Alaska,2018,54762.0
+Alaska,2019,54549.6
+Alaska,2020,51861.7
+Alaska,2021,59363.0
+Alaska,2022,65682.5
+Alaska,2023,68232.7
+Arizona,2000,165735.6
+Arizona,2001,172899.6
+Arizona,2002,180844.5
+Arizona,2003,194318.0
+Arizona,2004,207246.3
+Arizona,2005,227997.8
+Arizona,2006,246061.1
+Arizona,2007,261152.8
+Arizona,2008,261005.8
+Arizona,2009,244862.2
+Arizona,2010,250527.0
+Arizona,2011,261691.4
+Arizona,2012,272703.3
+Arizona,2013,278679.5
+Arizona,2014,286676.0
+Arizona,2015,298942.2
+Arizona,2016,313787.1
+Arizona,2017,333099.0
+Arizona,2018,353671.0
+Arizona,2019,375376.7
+Arizona,2020,390503.2
+Arizona,2021,438136.0
+Arizona,2022,488722.2
+Arizona,2023,530105.0
+Arkansas,2000,69176.3
+Arkansas,2001,71099.6
+Arkansas,2002,74453.1
+Arkansas,2003,79009.7
+Arkansas,2004,85928.6
+Arkansas,2005,91133.4
+Arkansas,2006,96073.7
+Arkansas,2007,98325.0
+Arkansas,2008,100206.7
+Arkansas,2009,97783.9
+Arkansas,2010,101699.3
+Arkansas,2011,105697.6
+Arkansas,2012,108836.0
+Arkansas,2013,114021.1
+Arkansas,2014,117388.7
+Arkansas,2015,118573.6
+Arkansas,2016,120987.4
+Arkansas,2017,123882.6
+Arkansas,2018,129213.8
+Arkansas,2019,132625.8
+Arkansas,2020,136145.9
+Arkansas,2021,154261.8
+Arkansas,2022,167863.5
+Arkansas,2023,178114.8
+California,2000,1354791.3
+California,2001,1373270.8
+California,2002,1419321.8
+California,2003,1498578.0
+California,2004,1585081.4
+California,2005,1698858.4
+California,2006,1812161.6
+California,2007,1900220.4
+California,2008,1946241.5
+California,2009,1879809.5
+California,2010,1938603.3
+California,2011,2014050.3
+California,2012,2108873.1
+California,2013,2223300.9
+California,2014,2342218.8
+California,2015,2487156.4
+California,2016,2586485.2
+California,2017,2740550.3
+California,2018,2899530.9
+California,2019,3068629.7
+California,2020,3072927.6
+California,2021,3418256.1
+California,2022,3618289.7
+California,2023,3827007.3
+Colorado,2000,179303.3
+Colorado,2001,185848.9
+Colorado,2002,189604.6
+Colorado,2003,195137.6
+Colorado,2004,203743.3
+Colorado,2005,220803.8
+Colorado,2006,232853.6
+Colorado,2007,248571.6
+Colorado,2008,257606.1
+Colorado,2009,249817.1
+Colorado,2010,256771.8
+Colorado,2011,266114.1
+Colorado,2012,274738.8
+Colorado,2013,291265.3
+Colorado,2014,309223.9
+Colorado,2015,320895.9
+Colorado,2016,330565.9
+Colorado,2017,350209.1
+Colorado,2018,373923.1
+Colorado,2019,397843.6
+Colorado,2020,396981.1
+Colorado,2021,445781.3
+Colorado,2022,499197.4
+Colorado,2023,533268.6
+Connecticut,2000,165523.4
+Connecticut,2001,171124.4
+Connecticut,2002,172929.7
+Connecticut,2003,177814.8
+Connecticut,2004,194722.9
+Connecticut,2005,204504.6
+Connecticut,2006,219812.2
+Connecticut,2007,232626.8
+Connecticut,2008,236110.7
+Connecticut,2009,231628.0
+Connecticut,2010,234022.2
+Connecticut,2011,233058.7
+Connecticut,2012,239907.5
+Connecticut,2013,240549.2
+Connecticut,2014,247114.7
+Connecticut,2015,260648.5
+Connecticut,2016,264760.4
+Connecticut,2017,273875.1
+Connecticut,2018,280535.4
+Connecticut,2019,286451.9
+Connecticut,2020,278747.9
+Connecticut,2021,297366.0
+Connecticut,2022,321625.2
+Connecticut,2023,341851.8
+Delaware,2000,43559.6
+Delaware,2001,46373.8
+Delaware,2002,45865.4
+Delaware,2003,47839.6
+Delaware,2004,51674.1
+Delaware,2005,52048.6
+Delaware,2006,55567.7
+Delaware,2007,56705.6
+Delaware,2008,55250.8
+Delaware,2009,57729.9
+Delaware,2010,58132.2
+Delaware,2011,61379.4
+Delaware,2012,62342.1
+Delaware,2013,62058.2
+Delaware,2014,68606.0
+Delaware,2015,72352.5
+Delaware,2016,70021.5
+Delaware,2017,69555.6
+Delaware,2018,73376.0
+Delaware,2019,78710.5
+Delaware,2020,77757.2
+Delaware,2021,83554.7
+Delaware,2022,97030.4
+Delaware,2023,103332.5
+District Of Columbia,2000,61267.7
+District Of Columbia,2001,65620.0
+District Of Columbia,2002,70078.0
+District Of Columbia,2003,74047.0
+District Of Columbia,2004,80600.7
+District Of Columbia,2005,85414.5
+District Of Columbia,2006,88350.9
+District Of Columbia,2007,94013.8
+District Of Columbia,2008,99240.4
+District Of Columbia,2009,100430.1
+District Of Columbia,2010,106128.6
+District Of Columbia,2011,109953.9
+District Of Columbia,2012,112512.7
+District Of Columbia,2013,114832.7
+District Of Columbia,2014,119998.0
+District Of Columbia,2015,124753.6
+District Of Columbia,2016,129933.5
+District Of Columbia,2017,134298.8
+District Of Columbia,2018,141240.2
+District Of Columbia,2019,145071.4
+District Of Columbia,2020,146854.6
+District Of Columbia,2021,156581.3
+District Of Columbia,2022,165106.2
+District Of Columbia,2023,174250.7
+Florida,2000,490094.4
+Florida,2001,519140.7
+Florida,2002,553359.9
+Florida,2003,590284.8
+Florida,2004,647041.8
+Florida,2005,704890.3
+Florida,2006,749925.0
+Florida,2007,781947.3
+Florida,2008,767357.8
+Florida,2009,739322.4
+Florida,2010,752998.4
+Florida,2011,761043.1
+Florida,2012,784545.9
+Florida,2013,819679.8
+Florida,2014,860112.6
+Florida,2015,918464.3
+Florida,2016,964500.8
+Florida,2017,1014866.9
+Florida,2018,1072085.6
+Florida,2019,1133718.0
+Florida,2020,1144653.2
+Florida,2021,1300807.8
+Florida,2022,1473688.1
+Florida,2023,1624642.3
+Georgia,2000,305323.7
+Georgia,2001,316872.7
+Georgia,2002,326017.9
+Georgia,2003,339540.5
+Georgia,2004,364530.1
+Georgia,2005,388707.2
+Georgia,2006,405664.2
+Georgia,2007,419384.8
+Georgia,2008,416303.5
+Georgia,2009,409876.2
+Georgia,2010,419013.1
+Georgia,2011,433137.1
+Georgia,2012,449375.6
+Georgia,2013,467559.5
+Georgia,2014,493370.3
+Georgia,2015,525516.8
+Georgia,2016,554903.2
+Georgia,2017,583543.3
+Georgia,2018,612803.4
+Georgia,2019,646695.8
+Georgia,2020,638488.3
+Georgia,2021,706004.6
+Georgia,2022,785922.7
+Georgia,2023,835755.3
+Hawaii,2000,41089.4
+Hawaii,2001,42500.2
+Hawaii,2002,44949.5
+Hawaii,2003,48420.7
+Hawaii,2004,52625.7
+Hawaii,2005,57211.8
+Hawaii,2006,60848.0
+Hawaii,2007,64106.0
+Hawaii,2008,65545.5
+Hawaii,2009,64464.3
+Hawaii,2010,66739.3
+Hawaii,2011,68801.1
+Hawaii,2012,71645.6
+Hawaii,2013,74598.5
+Hawaii,2014,77043.0
+Hawaii,2015,81410.2
+Hawaii,2016,84287.2
+Hawaii,2017,87436.4
+Hawaii,2018,90933.5
+Hawaii,2019,93240.2
+Hawaii,2020,84788.0
+Hawaii,2021,93684.2
+Hawaii,2022,103954.5
+Hawaii,2023,111740.2
+Idaho,2000,38344.1
+Idaho,2001,37740.9
+Idaho,2002,38990.7
+Idaho,2003,40778.6
+Idaho,2004,44732.9
+Idaho,2005,48805.1
+Idaho,2006,51099.0
+Idaho,2007,53712.4
+Idaho,2008,56203.6
+Idaho,2009,54507.9
+Idaho,2010,56086.2
+Idaho,2011,57418.2
+Idaho,2012,57933.7
+Idaho,2013,61712.6
+Idaho,2014,64501.7
+Idaho,2015,66064.9
+Idaho,2016,69185.2
+Idaho,2017,72935.1
+Idaho,2018,79072.4
+Idaho,2019,84429.4
+Idaho,2020,88056.8
+Idaho,2021,99884.1
+Idaho,2022,112609.7
+Idaho,2023,120588.1
+Illinois,2000,486089.7
+Illinois,2001,499618.4
+Illinois,2002,511485.9
+Illinois,2003,528577.0
+Illinois,2004,560079.8
+Illinois,2005,589153.7
+Illinois,2006,624068.1
+Illinois,2007,649307.4
+Illinois,2008,649677.3
+Illinois,2009,645843.2
+Illinois,2010,663929.0
+Illinois,2011,691805.5
+Illinois,2012,725478.0
+Illinois,2013,742890.9
+Illinois,2014,772291.7
+Illinois,2015,802592.0
+Illinois,2016,813561.6
+Illinois,2017,832826.8
+Illinois,2018,871024.2
+Illinois,2019,895601.8
+Illinois,2020,860807.8
+Illinois,2021,947223.9
+Illinois,2022,1037735.9
+Illinois,2023,1100794.1
+Indiana,2000,204147.3
+Indiana,2001,205325.1
+Indiana,2002,213419.6
+Indiana,2003,225349.3
+Indiana,2004,239278.5
+Indiana,2005,247428.3
+Indiana,2006,259030.3
+Indiana,2007,273340.8
+Indiana,2008,277774.5
+Indiana,2009,264925.0
+Indiana,2010,284685.8
+Indiana,2011,292373.8
+Indiana,2012,301277.4
+Indiana,2013,313466.9
+Indiana,2014,329360.9
+Indiana,2015,333163.8
+Indiana,2016,342716.6
+Indiana,2017,357535.8
+Indiana,2018,377376.9
+Indiana,2019,384838.7
+Indiana,2020,378293.0
+Indiana,2021,425270.9
+Indiana,2022,467679.6
+Indiana,2023,496849.5
+Iowa,2000,93125.6
+Iowa,2001,94922.6
+Iowa,2002,98669.4
+Iowa,2003,105329.7
+Iowa,2004,117149.8
+Iowa,2005,122866.1
+Iowa,2006,127670.8
+Iowa,2007,137590.2
+Iowa,2008,137749.2
+Iowa,2009,137094.3
+Iowa,2010,142497.7
+Iowa,2011,149026.1
+Iowa,2012,158553.1
+Iowa,2013,162415.0
+Iowa,2014,173734.2
+Iowa,2015,181471.7
+Iowa,2016,183834.8
+Iowa,2017,187125.0
+Iowa,2018,193155.1
+Iowa,2019,196262.5
+Iowa,2020,199449.6
+Iowa,2021,225055.3
+Iowa,2022,244156.8
+Iowa,2023,253166.5
+Kansas,2000,85990.5
+Kansas,2001,88869.7
+Kansas,2002,91359.0
+Kansas,2003,95236.3
+Kansas,2004,98913.7
+Kansas,2005,105343.9
+Kansas,2006,113831.8
+Kansas,2007,123608.9
+Kansas,2008,129223.2
+Kansas,2009,126049.7
+Kansas,2010,129235.7
+Kansas,2011,136747.1
+Kansas,2012,141812.1
+Kansas,2013,144999.3
+Kansas,2014,150276.1
+Kansas,2015,155699.0
+Kansas,2016,162144.5
+Kansas,2017,166273.6
+Kansas,2018,173373.0
+Kansas,2019,176068.8
+Kansas,2020,175385.6
+Kansas,2021,188993.3
+Kansas,2022,213368.8
+Kansas,2023,224851.3
+Kentucky,2000,114549.6
+Kentucky,2001,117767.9
+Kentucky,2002,122731.2
+Kentucky,2003,128289.6
+Kentucky,2004,135694.5
+Kentucky,2005,144914.9
+Kentucky,2006,153009.8
+Kentucky,2007,156900.0
+Kentucky,2008,160700.2
+Kentucky,2009,157440.1
+Kentucky,2010,166656.3
+Kentucky,2011,171238.1
+Kentucky,2012,178370.6
+Kentucky,2013,184920.6
+Kentucky,2014,188326.4
+Kentucky,2015,194621.2
+Kentucky,2016,197944.8
+Kentucky,2017,203564.0
+Kentucky,2018,210509.1
+Kentucky,2019,220678.8
+Kentucky,2020,218948.6
+Kentucky,2021,238693.7
+Kentucky,2022,262586.6
+Kentucky,2023,283267.7
+Louisiana,2000,132375.8
+Louisiana,2001,138204.3
+Louisiana,2002,140082.8
+Louisiana,2003,155198.7
+Louisiana,2004,170999.6
+Louisiana,2005,199314.2
+Louisiana,2006,207249.8
+Louisiana,2007,203771.3
+Louisiana,2008,213803.5
+Louisiana,2009,206111.5
+Louisiana,2010,226555.6
+Louisiana,2011,230518.7
+Louisiana,2012,235960.9
+Louisiana,2013,231652.7
+Louisiana,2014,240965.0
+Louisiana,2015,234324.2
+Louisiana,2016,227440.3
+Louisiana,2017,239830.7
+Louisiana,2018,256444.4
+Louisiana,2019,257499.0
+Louisiana,2020,233652.0
+Louisiana,2021,273063.3
+Louisiana,2022,304299.3
+Louisiana,2023,318044.3
+Maine,2000,37222.0
+Maine,2001,38925.7
+Maine,2002,40664.1
+Maine,2003,42493.4
+Maine,2004,45233.1
+Maine,2005,47028.1
+Maine,2006,48889.3
+Maine,2007,50291.3
+Maine,2008,51001.9
+Maine,2009,51451.2
+Maine,2010,52802.5
+Maine,2011,53104.5
+Maine,2012,54018.5
+Maine,2013,54924.8
+Maine,2014,56537.4
+Maine,2015,58755.8
+Maine,2016,61092.2
+Maine,2017,63000.6
+Maine,2018,66216.0
+Maine,2019,69708.7
+Maine,2020,72309.7
+Maine,2021,79407.6
+Maine,2022,86310.6
+Maine,2023,93743.8
+Maryland,2000,191430.2
+Maryland,2001,205276.0
+Maryland,2002,217001.4
+Maryland,2003,226803.4
+Maryland,2004,243449.8
+Maryland,2005,261795.3
+Maryland,2006,273791.0
+Maryland,2007,282618.2
+Maryland,2008,292908.3
+Maryland,2009,298282.8
+Maryland,2010,313930.5
+Maryland,2011,324920.9
+Maryland,2012,331869.0
+Maryland,2013,339895.8
+Maryland,2014,351743.1
+Maryland,2015,367314.1
+Maryland,2016,386496.4
+Maryland,2017,399714.5
+Maryland,2018,410771.8
+Maryland,2019,419391.6
+Maryland,2020,413804.5
+Maryland,2021,447714.3
+Maryland,2022,481861.4
+Maryland,2023,515035.9
+Massachusetts,2000,287091.4
+Massachusetts,2001,294876.4
+Massachusetts,2002,299915.8
+Massachusetts,2003,309736.1
+Massachusetts,2004,324919.0
+Massachusetts,2005,340637.8
+Massachusetts,2006,358418.3
+Massachusetts,2007,377985.6
+Massachusetts,2008,387923.4
+Massachusetts,2009,388963.9
+Massachusetts,2010,409270.0
+Massachusetts,2011,423684.9
+Massachusetts,2012,441373.9
+Massachusetts,2013,452580.4
+Massachusetts,2014,469824.9
+Massachusetts,2015,497767.0
+Massachusetts,2016,514108.0
+Massachusetts,2017,530129.4
+Massachusetts,2018,559605.0
+Massachusetts,2019,588069.5
+Massachusetts,2020,592855.5
+Massachusetts,2021,650308.8
+Massachusetts,2022,696323.1
+Massachusetts,2023,737867.4
+Michigan,2000,351879.5
+Michigan,2001,349127.5
+Michigan,2002,363372.1
+Michigan,2003,376123.8
+Michigan,2004,388764.6
+Michigan,2005,402828.8
+Michigan,2006,402537.3
+Michigan,2007,410613.0
+Michigan,2008,391633.6
+Michigan,2009,371707.0
+Michigan,2010,393179.6
+Michigan,2011,408354.1
+Michigan,2012,426141.1
+Michigan,2013,441470.8
+Michigan,2014,456123.5
+Michigan,2015,479222.7
+Michigan,2016,494752.5
+Michigan,2017,505101.5
+Michigan,2018,525240.8
+Michigan,2019,540237.3
+Michigan,2020,530161.3
+Michigan,2021,573329.4
+Michigan,2022,624173.2
+Michigan,2023,676030.8
+Minnesota,2000,192389.5
+Minnesota,2001,196869.4
+Minnesota,2002,204061.1
+Minnesota,2003,215975.1
+Minnesota,2004,231949.4
+Minnesota,2005,244635.4
+Minnesota,2006,252357.6
+Minnesota,2007,261250.7
+Minnesota,2008,268771.5
+Minnesota,2009,262628.8
+Minnesota,2010,274649.2
+Minnesota,2011,287070.8
+Minnesota,2012,298641.4
+Minnesota,2013,311752.1
+Minnesota,2014,324701.5
+Minnesota,2015,336762.0
+Minnesota,2016,345248.8
+Minnesota,2017,354721.9
+Minnesota,2018,372439.2
+Minnesota,2019,384850.2
+Minnesota,2020,378969.4
+Minnesota,2021,416141.9
+Minnesota,2022,457393.8
+Minnesota,2023,483222.0
+Mississippi,2000,66051.5
+Mississippi,2001,67750.2
+Mississippi,2002,69704.9
+Mississippi,2003,74418.4
+Mississippi,2004,78680.1
+Mississippi,2005,82991.6
+Mississippi,2006,87596.7
+Mississippi,2007,91876.5
+Mississippi,2008,95179.3
+Mississippi,2009,92378.0
+Mississippi,2010,94788.3
+Mississippi,2011,96799.1
+Mississippi,2012,100905.4
+Mississippi,2013,103042.6
+Mississippi,2014,105219.5
+Mississippi,2015,106623.9
+Mississippi,2016,107795.4
+Mississippi,2017,110281.4
+Mississippi,2018,113166.4
+Mississippi,2019,116135.7
+Mississippi,2020,117441.6
+Mississippi,2021,130404.6
+Mississippi,2022,141724.2
+Mississippi,2023,151511.9
+Missouri,2000,187012.8
+Missouri,2001,190388.7
+Missouri,2002,197399.0
+Missouri,2003,206005.2
+Missouri,2004,216977.5
+Missouri,2005,227594.6
+Missouri,2006,235816.9
+Missouri,2007,244085.3
+Missouri,2008,256431.1
+Missouri,2009,254306.2
+Missouri,2010,262013.4
+Missouri,2011,263330.0
+Missouri,2012,272482.4
+Missouri,2013,282659.7
+Missouri,2014,289340.7
+Missouri,2015,299597.7
+Missouri,2016,304143.3
+Missouri,2017,311273.8
+Missouri,2018,320451.6
+Missouri,2019,334750.2
+Missouri,2020,335970.8
+Missouri,2021,366193.1
+Missouri,2022,397536.9
+Missouri,2023,428887.3
+Montana,2000,21935.4
+Montana,2001,22798.0
+Montana,2002,23886.0
+Montana,2003,25781.1
+Montana,2004,28138.8
+Montana,2005,30823.7
+Montana,2006,33088.0
+Montana,2007,36116.1
+Montana,2008,37028.0
+Montana,2009,35880.0
+Montana,2010,38080.3
+Montana,2011,40592.3
+Montana,2012,42150.2
+Montana,2013,43584.0
+Montana,2014,45203.8
+Montana,2015,46542.4
+Montana,2016,45859.4
+Montana,2017,48470.5
+Montana,2018,51152.1
+Montana,2019,52715.6
+Montana,2020,53057.3
+Montana,2021,60314.8
+Montana,2022,69087.8
+Montana,2023,74690.3
+Nebraska,2000,56582.7
+Nebraska,2001,59634.3
+Nebraska,2002,61569.5
+Nebraska,2003,66471.7
+Nebraska,2004,70445.4
+Nebraska,2005,74886.7
+Nebraska,2006,79287.5
+Nebraska,2007,84291.9
+Nebraska,2008,86146.6
+Nebraska,2009,87325.5
+Nebraska,2010,91940.7
+Nebraska,2011,100526.5
+Nebraska,2012,102949.7
+Nebraska,2013,107247.0
+Nebraska,2014,112763.3
+Nebraska,2015,117402.3
+Nebraska,2016,119389.8
+Nebraska,2017,123219.9
+Nebraska,2018,127954.4
+Nebraska,2019,132848.2
+Nebraska,2020,135014.5
+Nebraska,2021,150952.5
+Nebraska,2022,167840.2
+Nebraska,2023,183780.9
+Nevada,2000,77181.5
+Nevada,2001,80968.6
+Nevada,2002,85541.0
+Nevada,2003,91365.0
+Nevada,2004,104132.0
+Nevada,2005,117165.1
+Nevada,2006,126613.4
+Nevada,2007,132045.4
+Nevada,2008,130570.9
+Nevada,2009,122471.2
+Nevada,2010,125149.0
+Nevada,2011,128638.4
+Nevada,2012,130238.2
+Nevada,2013,133592.5
+Nevada,2014,136918.4
+Nevada,2015,145786.8
+Nevada,2016,153318.0
+Nevada,2017,163199.1
+Nevada,2018,172547.9
+Nevada,2019,184611.1
+Nevada,2020,176178.7
+Nevada,2021,202091.8
+Nevada,2022,232437.9
+Nevada,2023,253443.3
+New Hampshire,2000,45604.9
+New Hampshire,2001,47037.3
+New Hampshire,2002,49109.6
+New Hampshire,2003,51609.7
+New Hampshire,2004,54545.7
+New Hampshire,2005,56914.6
+New Hampshire,2006,60152.7
+New Hampshire,2007,61984.8
+New Hampshire,2008,62095.3
+New Hampshire,2009,63052.2
+New Hampshire,2010,65310.8
+New Hampshire,2011,66557.3
+New Hampshire,2012,68412.0
+New Hampshire,2013,70897.4
+New Hampshire,2014,73455.1
+New Hampshire,2015,77385.8
+New Hampshire,2016,79759.7
+New Hampshire,2017,81179.6
+New Hampshire,2018,83859.4
+New Hampshire,2019,87868.2
+New Hampshire,2020,89041.6
+New Hampshire,2021,99433.3
+New Hampshire,2022,106824.6
+New Hampshire,2023,114427.8
+New Jersey,2000,360530.4
+New Jersey,2001,372819.2
+New Jersey,2002,385045.6
+New Jersey,2003,399996.5
+New Jersey,2004,415490.8
+New Jersey,2005,436064.4
+New Jersey,2006,457681.5
+New Jersey,2007,474539.6
+New Jersey,2008,493289.4
+New Jersey,2009,481452.7
+New Jersey,2010,491229.0
+New Jersey,2011,494292.8
+New Jersey,2012,516098.2
+New Jersey,2013,534212.1
+New Jersey,2014,543824.1
+New Jersey,2015,565807.7
+New Jersey,2016,578651.4
+New Jersey,2017,590086.7
+New Jersey,2018,619340.2
+New Jersey,2019,643317.7
+New Jersey,2020,632562.3
+New Jersey,2021,693733.8
+New Jersey,2022,756465.6
+New Jersey,2023,806894.0
+New Mexico,2000,55002.2
+New Mexico,2001,55660.2
+New Mexico,2002,57718.3
+New Mexico,2003,62867.9
+New Mexico,2004,70593.4
+New Mexico,2005,74130.9
+New Mexico,2006,78008.2
+New Mexico,2007,81100.3
+New Mexico,2008,84339.7
+New Mexico,2009,82641.3
+New Mexico,2010,84862.6
+New Mexico,2011,87056.0
+New Mexico,2012,87681.0
+New Mexico,2013,88773.3
+New Mexico,2014,92523.4
+New Mexico,2015,90779.4
+New Mexico,2016,90476.0
+New Mexico,2017,93210.1
+New Mexico,2018,98838.2
+New Mexico,2019,103821.0
+New Mexico,2020,101035.5
+New Mexico,2021,113781.7
+New Mexico,2022,129469.1
+New Mexico,2023,138526.0
+New York,2000,839853.0
+New York,2001,876285.2
+New York,2002,885386.2
+New York,2003,908535.2
+New York,2004,958565.3
+New York,2005,1009851.0
+New York,2006,1072271.8
+New York,2007,1116265.3
+New York,2008,1107860.2
+New York,2009,1155492.3
+New York,2010,1217748.0
+New York,2011,1245769.4
+New York,2012,1324471.3
+New York,2013,1364632.9
+New York,2014,1434606.3
+New York,2015,1498474.7
+New York,2016,1556830.0
+New York,2017,1624800.7
+New York,2018,1710665.6
+New York,2019,1787470.9
+New York,2020,1782502.4
+New York,2021,1934524.0
+New York,2022,2071075.2
+New York,2023,2182549.0
+North Carolina,2000,277556.1
+North Carolina,2001,287317.1
+North Carolina,2002,297653.0
+North Carolina,2003,310200.3
+North Carolina,2004,329017.7
+North Carolina,2005,354798.5
+North Carolina,2006,388012.1
+North Carolina,2007,402188.3
+North Carolina,2008,420707.2
+North Carolina,2009,413096.8
+North Carolina,2010,422282.2
+North Carolina,2011,430040.1
+North Carolina,2012,444063.2
+North Carolina,2013,460946.4
+North Carolina,2014,482295.7
+North Carolina,2015,508672.4
+North Carolina,2016,528284.3
+North Carolina,2017,546810.1
+North Carolina,2018,568037.3
+North Carolina,2019,592449.6
+North Carolina,2020,600226.9
+North Carolina,2021,660804.7
+North Carolina,2022,729761.9
+North Carolina,2023,794838.0
+North Dakota,2000,18115.1
+North Dakota,2001,18976.9
+North Dakota,2002,20195.6
+North Dakota,2003,22129.9
+North Dakota,2004,23209.6
+North Dakota,2005,24572.0
+North Dakota,2006,26406.5
+North Dakota,2007,29044.6
+North Dakota,2008,32027.7
+North Dakota,2009,32310.4
+North Dakota,2010,35651.8
+North Dakota,2011,41602.1
+North Dakota,2012,52079.1
+North Dakota,2013,54877.0
+North Dakota,2014,61108.3
+North Dakota,2015,56952.2
+North Dakota,2016,52666.3
+North Dakota,2017,56530.2
+North Dakota,2018,60377.1
+North Dakota,2019,60892.5
+North Dakota,2020,56321.4
+North Dakota,2021,64830.0
+North Dakota,2022,75052.1
+North Dakota,2023,77898.1
+Ohio,2000,391032.3
+Ohio,2001,395864.2
+Ohio,2002,411191.1
+Ohio,2003,425530.7
+Ohio,2004,447813.3
+Ohio,2005,470179.5
+Ohio,2006,482904.0
+Ohio,2007,497600.1
+Ohio,2008,500916.4
+Ohio,2009,484407.1
+Ohio,2010,500274.2
+Ohio,2011,525456.4
+Ohio,2012,543035.4
+Ohio,2013,566419.9
+Ohio,2014,597152.3
+Ohio,2015,615275.5
+Ohio,2016,627294.7
+Ohio,2017,652187.5
+Ohio,2018,672540.1
+Ohio,2019,702914.8
+Ohio,2020,692938.3
+Ohio,2021,764161.4
+Ohio,2022,830498.8
+Ohio,2023,883957.1
+Oklahoma,2000,91645.7
+Oklahoma,2001,97505.3
+Oklahoma,2002,99916.9
+Oklahoma,2003,106175.1
+Oklahoma,2004,114237.5
+Oklahoma,2005,125961.4
+Oklahoma,2006,138352.3
+Oklahoma,2007,146582.4
+Oklahoma,2008,161609.0
+Oklahoma,2009,147332.4
+Oklahoma,2010,155267.5
+Oklahoma,2011,167207.9
+Oklahoma,2012,175361.2
+Oklahoma,2013,184104.6
+Oklahoma,2014,197074.1
+Oklahoma,2015,187364.7
+Oklahoma,2016,182238.8
+Oklahoma,2017,192538.6
+Oklahoma,2018,204193.9
+Oklahoma,2019,205992.7
+Oklahoma,2020,192222.0
+Oklahoma,2021,219132.4
+Oklahoma,2022,247541.5
+Oklahoma,2023,255933.2
+Oregon,2000,117057.2
+Oregon,2001,117002.4
+Oregon,2002,120556.1
+Oregon,2003,126822.1
+Oregon,2004,136495.9
+Oregon,2005,143556.3
+Oregon,2006,153779.6
+Oregon,2007,159676.2
+Oregon,2008,164122.9
+Oregon,2009,159330.4
+Oregon,2010,163150.5
+Oregon,2011,169693.8
+Oregon,2012,173856.8
+Oregon,2013,178975.4
+Oregon,2014,187837.6
+Oregon,2015,200592.6
+Oregon,2016,211782.4
+Oregon,2017,225534.5
+Oregon,2018,238466.9
+Oregon,2019,248781.8
+Oregon,2020,250660.6
+Oregon,2021,276367.7
+Oregon,2022,297084.3
+Oregon,2023,314895.0
+Pennsylvania,2000,409330.2
+Pennsylvania,2001,428463.7
+Pennsylvania,2002,440887.5
+Pennsylvania,2003,460478.3
+Pennsylvania,2004,486384.5
+Pennsylvania,2005,510763.9
+Pennsylvania,2006,528771.2
+Pennsylvania,2007,563238.6
+Pennsylvania,2008,586886.6
+Pennsylvania,2009,581219.9
+Pennsylvania,2010,604629.6
+Pennsylvania,2011,623767.9
+Pennsylvania,2012,646434.3
+Pennsylvania,2013,670767.4
+Pennsylvania,2014,695546.6
+Pennsylvania,2015,716534.3
+Pennsylvania,2016,733165.9
+Pennsylvania,2017,754318.0
+Pennsylvania,2018,780620.7
+Pennsylvania,2019,802233.1
+Pennsylvania,2020,778297.2
+Pennsylvania,2021,844875.5
+Pennsylvania,2022,916861.7
+Pennsylvania,2023,966444.0
+Rhode Island,2000,34608.5
+Rhode Island,2001,35940.1
+Rhode Island,2002,37891.2
+Rhode Island,2003,39787.1
+Rhode Island,2004,42578.2
+Rhode Island,2005,44413.3
+Rhode Island,2006,47165.3
+Rhode Island,2007,47490.1
+Rhode Island,2008,47138.9
+Rhode Island,2009,47647.2
+Rhode Island,2010,49409.1
+Rhode Island,2011,50123.7
+Rhode Island,2012,51527.5
+Rhode Island,2013,52994.2
+Rhode Island,2014,54612.5
+Rhode Island,2015,56604.0
+Rhode Island,2016,57714.6
+Rhode Island,2017,58771.6
+Rhode Island,2018,60064.9
+Rhode Island,2019,62814.7
+Rhode Island,2020,61980.9
+Rhode Island,2021,67060.0
+Rhode Island,2022,71978.2
+Rhode Island,2023,76313.5
+South Carolina,2000,115332.7
+South Carolina,2001,119355.2
+South Carolina,2002,124765.2
+South Carolina,2003,131509.1
+South Carolina,2004,136679.9
+South Carolina,2005,145195.8
+South Carolina,2006,153453.4
+South Carolina,2007,162476.3
+South Carolina,2008,164471.2
+South Carolina,2009,162380.4
+South Carolina,2010,166767.4
+South Carolina,2011,172844.7
+South Carolina,2012,178503.9
+South Carolina,2013,186268.3
+South Carolina,2014,195744.4
+South Carolina,2015,207510.0
+South Carolina,2016,217555.5
+South Carolina,2017,224937.6
+South Carolina,2018,236561.7
+South Carolina,2019,249575.7
+South Carolina,2020,248952.7
+South Carolina,2021,272464.9
+South Carolina,2022,305070.0
+South Carolina,2023,332946.8
+South Dakota,2000,22866.7
+South Dakota,2001,23626.9
+South Dakota,2002,26343.5
+South Dakota,2003,27305.0
+South Dakota,2004,29380.9
+South Dakota,2005,31104.3
+South Dakota,2006,32559.3
+South Dakota,2007,35282.6
+South Dakota,2008,36939.3
+South Dakota,2009,36732.1
+South Dakota,2010,38208.2
+South Dakota,2011,42082.7
+South Dakota,2012,44127.3
+South Dakota,2013,45498.6
+South Dakota,2014,47159.9
+South Dakota,2015,48678.9
+South Dakota,2016,49842.6
+South Dakota,2017,51615.1
+South Dakota,2018,53349.5
+South Dakota,2019,55175.8
+South Dakota,2020,56847.3
+South Dakota,2021,63337.7
+South Dakota,2022,69425.6
+South Dakota,2023,74458.8
+Tennessee,2000,182209.7
+Tennessee,2001,185917.2
+Tennessee,2002,195386.1
+Tennessee,2003,204665.9
+Tennessee,2004,219862.4
+Tennessee,2005,231339.0
+Tennessee,2006,243104.4
+Tennessee,2007,248261.6
+Tennessee,2008,255546.7
+Tennessee,2009,252940.7
+Tennessee,2010,258657.6
+Tennessee,2011,270055.0
+Tennessee,2012,285897.5
+Tennessee,2013,296756.3
+Tennessee,2014,307448.5
+Tennessee,2015,326382.5
+Tennessee,2016,339350.2
+Tennessee,2017,355417.5
+Tennessee,2018,369713.2
+Tennessee,2019,385833.0
+Tennessee,2020,391588.6
+Tennessee,2021,443419.7
+Tennessee,2022,490587.0
+Tennessee,2023,531246.8
+Texas,2000,742161.5
+Texas,2001,780206.2
+Texas,2002,796357.3
+Texas,2003,840860.8
+Texas,2004,921230.7
+Texas,2005,1003745.9
+Texas,2006,1108236.5
+Texas,2007,1198565.0
+Texas,2008,1253142.0
+Texas,2009,1179168.1
+Texas,2010,1255660.8
+Texas,2011,1351776.9
+Texas,2012,1429588.0
+Texas,2013,1526781.9
+Texas,2014,1592177.6
+Texas,2015,1585985.9
+Texas,2016,1582981.5
+Texas,2017,1667313.0
+Texas,2018,1808026.9
+Texas,2019,1864872.3
+Texas,2020,1810670.2
+Texas,2021,2117013.7
+Texas,2022,2476903.2
+Texas,2023,2637237.6
+Utah,2000,70056.3
+Utah,2001,73042.5
+Utah,2002,76289.4
+Utah,2003,79504.7
+Utah,2004,86766.7
+Utah,2005,95512.0
+Utah,2006,106787.1
+Utah,2007,115180.7
+Utah,2008,116949.2
+Utah,2009,113834.8
+Utah,2010,118296.3
+Utah,2011,125137.8
+Utah,2012,129431.4
+Utah,2013,135344.3
+Utah,2014,142627.7
+Utah,2015,149762.1
+Utah,2016,159330.6
+Utah,2017,172075.0
+Utah,2018,186805.7
+Utah,2019,201312.2
+Utah,2020,206240.5
+Utah,2021,233320.9
+Utah,2022,261548.5
+Utah,2023,283230.8
+Vermont,2000,18492.9
+Vermont,2001,19467.1
+Vermont,2002,20383.5
+Vermont,2003,21398.5
+Vermont,2004,22986.3
+Vermont,2005,23763.0
+Vermont,2006,24507.1
+Vermont,2007,25025.2
+Vermont,2008,26140.4
+Vermont,2009,26220.0
+Vermont,2010,27478.3
+Vermont,2011,28558.5
+Vermont,2012,29325.6
+Vermont,2013,29477.6
+Vermont,2014,30359.4
+Vermont,2015,31152.4
+Vermont,2016,31840.2
+Vermont,2017,32589.2
+Vermont,2018,33482.6
+Vermont,2019,34760.3
+Vermont,2020,34572.3
+Vermont,2021,37290.8
+Vermont,2022,41211.2
+Vermont,2023,43931.6
+Virginia,2000,268608.7
+Virginia,2001,285663.4
+Virginia,2002,294929.1
+Virginia,2003,311093.1
+Virginia,2004,331815.8
+Virginia,2005,357427.0
+Virginia,2006,376429.4
+Virginia,2007,391595.5
+Virginia,2008,402157.8
+Virginia,2009,409935.3
+Virginia,2010,425490.8
+Virginia,2011,433683.7
+Virginia,2012,445008.5
+Virginia,2013,456911.6
+Virginia,2014,465601.7
+Virginia,2015,485540.9
+Virginia,2016,499032.4
+Virginia,2017,515167.2
+Virginia,2018,537158.3
+Virginia,2019,561701.8
+Virginia,2020,566101.5
+Virginia,2021,616187.9
+Virginia,2022,665624.7
+Virginia,2023,722767.4
+Washington,2000,237594.0
+Washington,2001,237978.2
+Washington,2002,245629.8
+Washington,2003,254720.2
+Washington,2004,267423.9
+Washington,2005,293402.0
+Washington,2006,314190.8
+Washington,2007,341712.3
+Washington,2008,352460.7
+Washington,2009,349945.4
+Washington,2010,363544.2
+Washington,2011,377518.8
+Washington,2012,398358.5
+Washington,2013,416924.1
+Washington,2014,439851.2
+Washington,2015,467590.6
+Washington,2016,489790.2
+Washington,2017,527169.4
+Washington,2018,570337.8
+Washington,2019,608643.4
+Washington,2020,617739.1
+Washington,2021,683367.0
+Washington,2022,741002.8
+Washington,2023,801455.5
+West Virginia,2000,42620.7
+West Virginia,2001,44105.1
+West Virginia,2002,45627.4
+West Virginia,2003,47230.4
+West Virginia,2004,49865.9
+West Virginia,2005,53814.3
+West Virginia,2006,57204.1
+West Virginia,2007,59480.4
+West Virginia,2008,62978.7
+West Virginia,2009,64040.1
+West Virginia,2010,66160.4
+West Virginia,2011,69367.6
+West Virginia,2012,70303.1
+West Virginia,2013,71758.6
+West Virginia,2014,73042.6
+West Virginia,2015,71713.4
+West Virginia,2016,71248.9
+West Virginia,2017,75172.4
+West Virginia,2018,79794.3
+West Virginia,2019,80242.4
+West Virginia,2020,77536.5
+West Virginia,2021,87178.8
+West Virginia,2022,98824.1
+West Virginia,2023,101479.9
+Wisconsin,2000,180883.1
+Wisconsin,2001,188662.8
+Wisconsin,2002,195541.5
+Wisconsin,2003,203814.0
+Wisconsin,2004,216370.4
+Wisconsin,2005,226937.5
+Wisconsin,2006,237571.9
+Wisconsin,2007,245837.7
+Wisconsin,2008,246493.0
+Wisconsin,2009,246323.8
+Wisconsin,2010,256159.5
+Wisconsin,2011,265444.0
+Wisconsin,2012,276253.4
+Wisconsin,2013,283791.4
+Wisconsin,2014,296169.9
+Wisconsin,2015,308304.5
+Wisconsin,2016,315420.0
+Wisconsin,2017,321886.8
+Wisconsin,2018,335144.3
+Wisconsin,2019,346906.6
+Wisconsin,2020,344691.0
+Wisconsin,2021,368997.3
+Wisconsin,2022,403570.3
+Wisconsin,2023,431913.9
+Wyoming,2000,17153.7
+Wyoming,2001,18741.7
+Wyoming,2002,19160.8
+Wyoming,2003,21199.0
+Wyoming,2004,23418.1
+Wyoming,2005,27530.2
+Wyoming,2006,32692.2
+Wyoming,2007,36912.8
+Wyoming,2008,42694.6
+Wyoming,2009,36282.2
+Wyoming,2010,37567.5
+Wyoming,2011,39615.1
+Wyoming,2012,38679.3
+Wyoming,2013,39365.6
+Wyoming,2014,40573.9
+Wyoming,2015,38624.8
+Wyoming,2016,36105.9
+Wyoming,2017,37620.3
+Wyoming,2018,39614.5
+Wyoming,2019,40029.5
+Wyoming,2020,36982.7
+Wyoming,2021,42410.6
+Wyoming,2022,49570.4
+Wyoming,2023,51350.1

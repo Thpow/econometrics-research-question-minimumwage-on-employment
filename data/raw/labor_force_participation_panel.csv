@@ -1,0 +1,1225 @@
+state,year,labor_force_participation_rate
+Alabama,2000,63.58
+Alabama,2001,62.72
+Alabama,2002,62.12
+Alabama,2003,62.21
+Alabama,2004,62.07
+Alabama,2005,61.46
+Alabama,2006,61.52
+Alabama,2007,61.19
+Alabama,2008,60.49
+Alabama,2009,59.16
+Alabama,2010,59.8
+Alabama,2011,59.43
+Alabama,2012,58.32
+Alabama,2013,57.68
+Alabama,2014,56.95
+Alabama,2015,56.72
+Alabama,2016,56.98
+Alabama,2017,56.9
+Alabama,2018,57.32
+Alabama,2019,57.71
+Alabama,2020,57.15
+Alabama,2021,56.37
+Alabama,2022,56.68
+Alabama,2023,57.09
+Alaska,2000,73.34
+Alaska,2001,72.62
+Alaska,2002,72.39
+Alaska,2003,72.31
+Alaska,2004,71.62
+Alaska,2005,71.62
+Alaska,2006,71.08
+Alaska,2007,70.55
+Alaska,2008,70.83
+Alaska,2009,70.09
+Alaska,2010,69.57
+Alaska,2011,68.82
+Alaska,2012,68.0
+Alaska,2013,67.5
+Alaska,2014,67.43
+Alaska,2015,66.73
+Alaska,2016,66.2
+Alaska,2017,65.94
+Alaska,2018,65.01
+Alaska,2019,64.58
+Alaska,2020,63.49
+Alaska,2021,64.35
+Alaska,2022,64.77
+Alaska,2023,65.02
+Arizona,2000,65.32
+Arizona,2001,65.65
+Arizona,2002,66.09
+Arizona,2003,65.53
+Arizona,2004,64.94
+Arizona,2005,64.45
+Arizona,2006,64.41
+Arizona,2007,63.7
+Arizona,2008,63.87
+Arizona,2009,63.78
+Arizona,2010,62.84
+Arizona,2011,61.48
+Arizona,2012,60.6
+Arizona,2013,59.96
+Arizona,2014,59.89
+Arizona,2015,60.07
+Arizona,2016,60.25
+Arizona,2017,60.57
+Arizona,2018,61.22
+Arizona,2019,61.99
+Arizona,2020,61.38
+Arizona,2021,61.34
+Arizona,2022,61.52
+Arizona,2023,62.04
+Arkansas,2000,62.21
+Arkansas,2001,61.88
+Arkansas,2002,62.22
+Arkansas,2003,62.01
+Arkansas,2004,62.38
+Arkansas,2005,63.08
+Arkansas,2006,62.72
+Arkansas,2007,62.27
+Arkansas,2008,62.03
+Arkansas,2009,61.37
+Arkansas,2010,60.63
+Arkansas,2011,60.23
+Arkansas,2012,59.6
+Arkansas,2013,58.57
+Arkansas,2014,58.12
+Arkansas,2015,58.31
+Arkansas,2016,58.12
+Arkansas,2017,58.05
+Arkansas,2018,57.89
+Arkansas,2019,58.12
+Arkansas,2020,57.38
+Arkansas,2021,56.55
+Arkansas,2022,57.37
+Arkansas,2023,57.77
+California,2000,67.15
+California,2001,67.05
+California,2002,66.67
+California,2003,65.88
+California,2004,65.52
+California,2005,65.51
+California,2006,65.4
+California,2007,65.73
+California,2008,65.95
+California,2009,65.3
+California,2010,64.17
+California,2011,63.39
+California,2012,63.05
+California,2013,62.71
+California,2014,62.34
+California,2015,62.17
+California,2016,62.23
+California,2017,62.27
+California,2018,62.28
+California,2019,62.44
+California,2020,60.85
+California,2021,61.07
+California,2022,61.74
+California,2023,62.15
+Colorado,2000,72.09
+Colorado,2001,71.56
+Colorado,2002,71.89
+Colorado,2003,72.12
+Colorado,2004,72.65
+Colorado,2005,72.4
+Colorado,2006,72.78
+Colorado,2007,72.64
+Colorado,2008,72.47
+Colorado,2009,71.35
+Colorado,2010,70.24
+Colorado,2011,69.68
+Colorado,2012,69.01
+Colorado,2013,68.16
+Colorado,2014,67.7
+Colorado,2015,66.83
+Colorado,2016,67.0
+Colorado,2017,67.77
+Colorado,2018,68.57
+Colorado,2019,68.64
+Colorado,2020,67.23
+Colorado,2021,68.02
+Colorado,2022,68.08
+Colorado,2023,68.11
+Connecticut,2000,67.98
+Connecticut,2001,67.05
+Connecticut,2002,67.46
+Connecticut,2003,67.33
+Connecticut,2004,66.63
+Connecticut,2005,67.04
+Connecticut,2006,67.95
+Connecticut,2007,68.56
+Connecticut,2008,68.78
+Connecticut,2009,68.56
+Connecticut,2010,68.27
+Connecticut,2011,67.73
+Connecticut,2012,66.41
+Connecticut,2013,65.42
+Connecticut,2014,65.92
+Connecticut,2015,65.9
+Connecticut,2016,65.88
+Connecticut,2017,66.1
+Connecticut,2018,65.95
+Connecticut,2019,66.37
+Connecticut,2020,64.56
+Connecticut,2021,63.18
+Connecticut,2022,65.35
+Connecticut,2023,64.29
+Delaware,2000,69.07
+Delaware,2001,69.62
+Delaware,2002,67.89
+Delaware,2003,66.69
+Delaware,2004,66.33
+Delaware,2005,66.93
+Delaware,2006,67.22
+Delaware,2007,66.61
+Delaware,2008,66.28
+Delaware,2009,63.95
+Delaware,2010,62.02
+Delaware,2011,62.19
+Delaware,2012,61.93
+Delaware,2013,60.9
+Delaware,2014,61.37
+Delaware,2015,61.9
+Delaware,2016,62.06
+Delaware,2017,62.24
+Delaware,2018,62.2
+Delaware,2019,61.98
+Delaware,2020,61.37
+Delaware,2021,61.44
+Delaware,2022,60.96
+Delaware,2023,60.93
+District Of Columbia,2000,67.8
+District Of Columbia,2001,67.55
+District Of Columbia,2002,66.58
+District Of Columbia,2003,66.58
+District Of Columbia,2004,67.22
+District Of Columbia,2005,67.9
+District Of Columbia,2006,67.89
+District Of Columbia,2007,68.84
+District Of Columbia,2008,69.94
+District Of Columbia,2009,69.26
+District Of Columbia,2010,68.77
+District Of Columbia,2011,67.77
+District Of Columbia,2012,69.06
+District Of Columbia,2013,69.4
+District Of Columbia,2014,69.32
+District Of Columbia,2015,69.62
+District Of Columbia,2016,69.86
+District Of Columbia,2017,70.47
+District Of Columbia,2018,70.48
+District Of Columbia,2019,71.16
+District Of Columbia,2020,69.73
+District Of Columbia,2021,69.46
+District Of Columbia,2022,71.17
+District Of Columbia,2023,72.12
+Florida,2000,63.34
+Florida,2001,63.34
+Florida,2002,62.5
+Florida,2003,61.98
+Florida,2004,62.15
+Florida,2005,62.75
+Florida,2006,63.45
+Florida,2007,63.87
+Florida,2008,63.43
+Florida,2009,62.07
+Florida,2010,61.64
+Florida,2011,61.08
+Florida,2012,60.51
+Florida,2013,60.09
+Florida,2014,59.87
+Florida,2015,59.33
+Florida,2016,59.35
+Florida,2017,59.35
+Florida,2018,59.28
+Florida,2019,59.5
+Florida,2020,57.53
+Florida,2021,58.02
+Florida,2022,58.76
+Florida,2023,59.01
+Georgia,2000,68.88
+Georgia,2001,68.21
+Georgia,2002,68.06
+Georgia,2003,67.98
+Georgia,2004,67.48
+Georgia,2005,67.92
+Georgia,2006,68.05
+Georgia,2007,68.03
+Georgia,2008,67.61
+Georgia,2009,65.42
+Georgia,2010,64.21
+Georgia,2011,64.08
+Georgia,2012,63.83
+Georgia,2013,62.91
+Georgia,2014,62.11
+Georgia,2015,61.09
+Georgia,2016,62.4
+Georgia,2017,63.8
+Georgia,2018,63.25
+Georgia,2019,62.84
+Georgia,2020,61.35
+Georgia,2021,61.83
+Georgia,2022,61.84
+Georgia,2023,62.03
+Hawaii,2000,67.29
+Hawaii,2001,67.1
+Hawaii,2002,65.88
+Hawaii,2003,65.54
+Hawaii,2004,64.98
+Hawaii,2005,65.64
+Hawaii,2006,65.89
+Hawaii,2007,65.46
+Hawaii,2008,65.34
+Hawaii,2009,63.98
+Hawaii,2010,63.29
+Hawaii,2011,62.92
+Hawaii,2012,61.26
+Hawaii,2013,60.8
+Hawaii,2014,61.63
+Hawaii,2015,61.73
+Hawaii,2016,62.11
+Hawaii,2017,62.04
+Hawaii,2018,61.52
+Hawaii,2019,61.08
+Hawaii,2020,59.12
+Hawaii,2021,59.51
+Hawaii,2022,59.9
+Hawaii,2023,60.23
+Idaho,2000,69.61
+Idaho,2001,69.96
+Idaho,2002,69.39
+Idaho,2003,68.68
+Idaho,2004,68.35
+Idaho,2005,68.91
+Idaho,2006,68.39
+Idaho,2007,67.75
+Idaho,2008,67.02
+Idaho,2009,66.67
+Idaho,2010,65.61
+Idaho,2011,65.04
+Idaho,2012,64.84
+Idaho,2013,64.53
+Idaho,2014,63.48
+Idaho,2015,63.84
+Idaho,2016,63.93
+Idaho,2017,63.97
+Idaho,2018,64.13
+Idaho,2019,64.42
+Idaho,2020,63.53
+Idaho,2021,63.23
+Idaho,2022,63.43
+Idaho,2023,63.57
+Illinois,2000,69.45
+Illinois,2001,68.58
+Illinois,2002,67.05
+Illinois,2003,66.35
+Illinois,2004,66.42
+Illinois,2005,66.7
+Illinois,2006,67.31
+Illinois,2007,68.09
+Illinois,2008,67.76
+Illinois,2009,66.78
+Illinois,2010,66.67
+Illinois,2011,66.02
+Illinois,2012,65.88
+Illinois,2013,65.42
+Illinois,2014,64.83
+Illinois,2015,64.77
+Illinois,2016,65.28
+Illinois,2017,64.62
+Illinois,2018,64.67
+Illinois,2019,64.62
+Illinois,2020,62.56
+Illinois,2021,63.01
+Illinois,2022,64.27
+Illinois,2023,64.42
+Indiana,2000,67.95
+Indiana,2001,67.88
+Indiana,2002,67.9
+Indiana,2003,67.77
+Indiana,2004,67.12
+Indiana,2005,67.37
+Indiana,2006,67.43
+Indiana,2007,66.17
+Indiana,2008,66.49
+Indiana,2009,65.32
+Indiana,2010,63.97
+Indiana,2011,63.78
+Indiana,2012,63.09
+Indiana,2013,63.07
+Indiana,2014,63.4
+Indiana,2015,63.84
+Indiana,2016,64.71
+Indiana,2017,64.29
+Indiana,2018,64.9
+Indiana,2019,64.6
+Indiana,2020,62.95
+Indiana,2021,62.82
+Indiana,2022,63.29
+Indiana,2023,63.43
+Iowa,2000,71.52
+Iowa,2001,71.97
+Iowa,2002,72.54
+Iowa,2003,71.37
+Iowa,2004,70.99
+Iowa,2005,71.55
+Iowa,2006,72.27
+Iowa,2007,72.08
+Iowa,2008,72.5
+Iowa,2009,71.91
+Iowa,2010,70.99
+Iowa,2011,70.3
+Iowa,2012,69.46
+Iowa,2013,69.73
+Iowa,2014,70.21
+Iowa,2015,69.94
+Iowa,2016,69.74
+Iowa,2017,68.75
+Iowa,2018,69.1
+Iowa,2019,69.96
+Iowa,2020,66.79
+Iowa,2021,66.9
+Iowa,2022,67.62
+Iowa,2023,67.5
+Kansas,2000,70.13
+Kansas,2001,69.49
+Kansas,2002,70.07
+Kansas,2003,70.69
+Kansas,2004,71.18
+Kansas,2005,70.73
+Kansas,2006,70.54
+Kansas,2007,70.58
+Kansas,2008,70.56
+Kansas,2009,71.09
+Kansas,2010,69.77
+Kansas,2011,69.26
+Kansas,2012,68.53
+Kansas,2013,68.25
+Kansas,2014,68.13
+Kansas,2015,67.79
+Kansas,2016,67.47
+Kansas,2017,66.99
+Kansas,2018,66.88
+Kansas,2019,67.16
+Kansas,2020,66.83
+Kansas,2021,66.62
+Kansas,2022,66.74
+Kansas,2023,67.0
+Kentucky,2000,63.35
+Kentucky,2001,62.79
+Kentucky,2002,62.12
+Kentucky,2003,62.27
+Kentucky,2004,62.05
+Kentucky,2005,62.02
+Kentucky,2006,62.43
+Kentucky,2007,62.2
+Kentucky,2008,61.7
+Kentucky,2009,62.06
+Kentucky,2010,61.64
+Kentucky,2011,61.18
+Kentucky,2012,60.86
+Kentucky,2013,60.39
+Kentucky,2014,58.62
+Kentucky,2015,57.47
+Kentucky,2016,58.08
+Kentucky,2017,58.73
+Kentucky,2018,58.59
+Kentucky,2019,58.87
+Kentucky,2020,57.15
+Kentucky,2021,57.36
+Kentucky,2022,57.87
+Kentucky,2023,57.66
+Louisiana,2000,61.57
+Louisiana,2001,61.49
+Louisiana,2002,60.91
+Louisiana,2003,60.88
+Louisiana,2004,60.77
+Louisiana,2005,63.27
+Louisiana,2006,62.66
+Louisiana,2007,61.65
+Louisiana,2008,61.66
+Louisiana,2009,61.07
+Louisiana,2010,60.71
+Louisiana,2011,59.92
+Louisiana,2012,59.77
+Louisiana,2013,59.64
+Louisiana,2014,60.34
+Louisiana,2015,60.24
+Louisiana,2016,59.2
+Louisiana,2017,58.68
+Louisiana,2018,58.74
+Louisiana,2019,58.57
+Louisiana,2020,57.27
+Louisiana,2021,57.57
+Louisiana,2022,58.14
+Louisiana,2023,58.28
+Maine,2000,68.17
+Maine,2001,67.19
+Maine,2002,66.77
+Maine,2003,66.69
+Maine,2004,66.22
+Maine,2005,66.63
+Maine,2006,66.68
+Maine,2007,66.22
+Maine,2008,66.03
+Maine,2009,65.39
+Maine,2010,65.02
+Maine,2011,64.83
+Maine,2012,64.8
+Maine,2013,64.92
+Maine,2014,64.08
+Maine,2015,63.03
+Maine,2016,63.34
+Maine,2017,63.53
+Maine,2018,63.02
+Maine,2019,62.42
+Maine,2020,59.66
+Maine,2021,60.39
+Maine,2022,59.31
+Maine,2023,59.48
+Maryland,2000,70.2
+Maryland,2001,70.06
+Maryland,2002,69.74
+Maryland,2003,69.0
+Maryland,2004,68.33
+Maryland,2005,68.72
+Maryland,2006,69.34
+Maryland,2007,69.02
+Maryland,2008,69.42
+Maryland,2009,69.08
+Maryland,2010,68.54
+Maryland,2011,67.93
+Maryland,2012,67.78
+Maryland,2013,67.47
+Maryland,2014,66.85
+Maryland,2015,66.81
+Maryland,2016,66.93
+Maryland,2017,67.73
+Maryland,2018,67.85
+Maryland,2019,68.83
+Maryland,2020,66.55
+Maryland,2021,64.88
+Maryland,2022,64.73
+Maryland,2023,64.81
+Massachusetts,2000,67.7
+Massachusetts,2001,68.08
+Massachusetts,2002,68.7
+Massachusetts,2003,68.01
+Massachusetts,2004,67.41
+Massachusetts,2005,66.83
+Massachusetts,2006,66.99
+Massachusetts,2007,66.92
+Massachusetts,2008,66.92
+Massachusetts,2009,66.43
+Massachusetts,2010,66.16
+Massachusetts,2011,65.72
+Massachusetts,2012,65.46
+Massachusetts,2013,64.96
+Massachusetts,2014,65.32
+Massachusetts,2015,65.2
+Massachusetts,2016,65.25
+Massachusetts,2017,65.97
+Massachusetts,2018,67.14
+Massachusetts,2019,67.23
+Massachusetts,2020,65.31
+Massachusetts,2021,65.09
+Massachusetts,2022,65.31
+Massachusetts,2023,65.45
+Michigan,2000,68.67
+Michigan,2001,67.84
+Michigan,2002,66.02
+Michigan,2003,65.63
+Michigan,2004,65.58
+Michigan,2005,65.54
+Michigan,2006,65.08
+Michigan,2007,64.3
+Michigan,2008,63.35
+Michigan,2009,62.93
+Michigan,2010,61.74
+Michigan,2011,60.17
+Michigan,2012,60.07
+Michigan,2013,60.52
+Michigan,2014,60.52
+Michigan,2015,60.37
+Michigan,2016,61.25
+Michigan,2017,61.43
+Michigan,2018,61.59
+Michigan,2019,61.88
+Michigan,2020,60.39
+Michigan,2021,59.24
+Michigan,2022,60.19
+Michigan,2023,61.59
+Minnesota,2000,75.08
+Minnesota,2001,75.35
+Minnesota,2002,75.12
+Minnesota,2003,74.92
+Minnesota,2004,74.32
+Minnesota,2005,73.35
+Minnesota,2006,72.75
+Minnesota,2007,72.24
+Minnesota,2008,71.97
+Minnesota,2009,71.74
+Minnesota,2010,71.51
+Minnesota,2011,71.24
+Minnesota,2012,70.58
+Minnesota,2013,70.23
+Minnesota,2014,70.09
+Minnesota,2015,70.22
+Minnesota,2016,70.03
+Minnesota,2017,70.06
+Minnesota,2018,69.6
+Minnesota,2019,69.85
+Minnesota,2020,69.66
+Minnesota,2021,67.75
+Minnesota,2022,67.91
+Minnesota,2023,68.22
+Mississippi,2000,62.43
+Mississippi,2001,61.42
+Mississippi,2002,61.05
+Mississippi,2003,61.45
+Mississippi,2004,61.53
+Mississippi,2005,61.38
+Mississippi,2006,59.57
+Mississippi,2007,59.5
+Mississippi,2008,59.12
+Mississippi,2009,57.52
+Mississippi,2010,58.77
+Mississippi,2011,60.04
+Mississippi,2012,59.12
+Mississippi,2013,56.45
+Mississippi,2014,54.96
+Mississippi,2015,55.42
+Mississippi,2016,55.71
+Mississippi,2017,55.69
+Mississippi,2018,55.62
+Mississippi,2019,56.15
+Mississippi,2020,54.77
+Mississippi,2021,55.19
+Mississippi,2022,55.12
+Mississippi,2023,54.48
+Missouri,2000,70.01
+Missouri,2001,69.83
+Missouri,2002,69.12
+Missouri,2003,68.62
+Missouri,2004,68.25
+Missouri,2005,67.88
+Missouri,2006,67.69
+Missouri,2007,67.53
+Missouri,2008,67.01
+Missouri,2009,66.62
+Missouri,2010,65.64
+Missouri,2011,65.11
+Missouri,2012,64.23
+Missouri,2013,64.18
+Missouri,2014,64.38
+Missouri,2015,64.55
+Missouri,2016,64.61
+Missouri,2017,63.99
+Missouri,2018,63.64
+Missouri,2019,63.89
+Missouri,2020,62.74
+Missouri,2021,62.61
+Missouri,2022,62.63
+Missouri,2023,63.37
+Montana,2000,68.45
+Montana,2001,67.1
+Montana,2002,66.53
+Montana,2003,66.3
+Montana,2004,66.52
+Montana,2005,66.6
+Montana,2006,66.95
+Montana,2007,67.31
+Montana,2008,67.26
+Montana,2009,65.27
+Montana,2010,64.41
+Montana,2011,64.02
+Montana,2012,64.22
+Montana,2013,64.14
+Montana,2014,63.79
+Montana,2015,63.81
+Montana,2016,63.65
+Montana,2017,63.36
+Montana,2018,63.34
+Montana,2019,63.68
+Montana,2020,62.88
+Montana,2021,62.1
+Montana,2022,62.77
+Montana,2023,63.06
+Nebraska,2000,73.33
+Nebraska,2001,73.33
+Nebraska,2002,73.38
+Nebraska,2003,73.98
+Nebraska,2004,74.04
+Nebraska,2005,73.38
+Nebraska,2006,72.79
+Nebraska,2007,72.91
+Nebraska,2008,73.01
+Nebraska,2009,72.24
+Nebraska,2010,71.48
+Nebraska,2011,71.76
+Nebraska,2012,71.92
+Nebraska,2013,71.6
+Nebraska,2014,70.75
+Nebraska,2015,70.13
+Nebraska,2016,69.92
+Nebraska,2017,69.41
+Nebraska,2018,69.76
+Nebraska,2019,70.34
+Nebraska,2020,69.58
+Nebraska,2021,69.29
+Nebraska,2022,69.47
+Nebraska,2023,69.35
+Nevada,2000,70.27
+Nevada,2001,70.39
+Nevada,2002,69.28
+Nevada,2003,67.92
+Nevada,2004,67.0
+Nevada,2005,67.39
+Nevada,2006,68.58
+Nevada,2007,69.52
+Nevada,2008,69.43
+Nevada,2009,67.48
+Nevada,2010,65.72
+Nevada,2011,65.02
+Nevada,2012,64.52
+Nevada,2013,63.77
+Nevada,2014,63.16
+Nevada,2015,62.72
+Nevada,2016,62.23
+Nevada,2017,62.58
+Nevada,2018,63.4
+Nevada,2019,64.16
+Nevada,2020,61.32
+Nevada,2021,60.14
+Nevada,2022,61.66
+Nevada,2023,62.62
+New Hampshire,2000,72.28
+New Hampshire,2001,71.69
+New Hampshire,2002,71.39
+New Hampshire,2003,71.31
+New Hampshire,2004,71.02
+New Hampshire,2005,71.26
+New Hampshire,2006,71.0
+New Hampshire,2007,70.84
+New Hampshire,2008,70.76
+New Hampshire,2009,69.97
+New Hampshire,2010,69.91
+New Hampshire,2011,69.42
+New Hampshire,2012,69.28
+New Hampshire,2013,69.08
+New Hampshire,2014,68.62
+New Hampshire,2015,68.48
+New Hampshire,2016,68.58
+New Hampshire,2017,68.19
+New Hampshire,2018,68.56
+New Hampshire,2019,68.87
+New Hampshire,2020,66.8
+New Hampshire,2021,65.52
+New Hampshire,2022,65.63
+New Hampshire,2023,65.27
+New Jersey,2000,66.53
+New Jersey,2001,66.1
+New Jersey,2002,66.48
+New Jersey,2003,66.09
+New Jersey,2004,65.85
+New Jersey,2005,66.14
+New Jersey,2006,66.6
+New Jersey,2007,66.23
+New Jersey,2008,66.73
+New Jersey,2009,67.0
+New Jersey,2010,66.63
+New Jersey,2011,66.15
+New Jersey,2012,66.01
+New Jersey,2013,65.02
+New Jersey,2014,64.23
+New Jersey,2015,64.13
+New Jersey,2016,63.93
+New Jersey,2017,63.45
+New Jersey,2018,63.01
+New Jersey,2019,63.83
+New Jersey,2020,62.92
+New Jersey,2021,62.85
+New Jersey,2022,63.84
+New Jersey,2023,64.53
+New Mexico,2000,63.22
+New Mexico,2001,63.31
+New Mexico,2002,63.19
+New Mexico,2003,63.18
+New Mexico,2004,62.9
+New Mexico,2005,62.9
+New Mexico,2006,62.43
+New Mexico,2007,61.87
+New Mexico,2008,61.97
+New Mexico,2009,60.58
+New Mexico,2010,59.62
+New Mexico,2011,58.68
+New Mexico,2012,58.48
+New Mexico,2013,58.18
+New Mexico,2014,58.11
+New Mexico,2015,58.23
+New Mexico,2016,58.23
+New Mexico,2017,57.98
+New Mexico,2018,57.69
+New Mexico,2019,57.98
+New Mexico,2020,55.93
+New Mexico,2021,56.32
+New Mexico,2022,56.53
+New Mexico,2023,57.27
+New York,2000,62.84
+New York,2001,62.32
+New York,2002,63.11
+New York,2003,62.61
+New York,2004,62.73
+New York,2005,63.02
+New York,2006,63.06
+New York,2007,62.62
+New York,2008,63.18
+New York,2009,63.14
+New York,2010,62.63
+New York,2011,61.58
+New York,2012,61.68
+New York,2013,61.62
+New York,2014,60.68
+New York,2015,60.65
+New York,2016,60.56
+New York,2017,60.74
+New York,2018,60.55
+New York,2019,60.71
+New York,2020,59.03
+New York,2021,59.55
+New York,2022,60.29
+New York,2023,61.01
+North Carolina,2000,67.54
+North Carolina,2001,67.48
+North Carolina,2002,66.63
+North Carolina,2003,66.98
+North Carolina,2004,66.17
+North Carolina,2005,65.91
+North Carolina,2006,66.09
+North Carolina,2007,65.6
+North Carolina,2008,65.12
+North Carolina,2009,64.59
+North Carolina,2010,63.5
+North Carolina,2011,62.83
+North Carolina,2012,62.9
+North Carolina,2013,61.89
+North Carolina,2014,61.07
+North Carolina,2015,61.05
+North Carolina,2016,61.21
+North Carolina,2017,61.37
+North Carolina,2018,61.23
+North Carolina,2019,61.52
+North Carolina,2020,58.96
+North Carolina,2021,59.55
+North Carolina,2022,61.38
+North Carolina,2023,61.23
+North Dakota,2000,70.86
+North Dakota,2001,70.84
+North Dakota,2002,70.87
+North Dakota,2003,71.62
+North Dakota,2004,72.23
+North Dakota,2005,72.48
+North Dakota,2006,73.32
+North Dakota,2007,73.92
+North Dakota,2008,74.17
+North Dakota,2009,73.14
+North Dakota,2010,72.98
+North Dakota,2011,72.93
+North Dakota,2012,72.8
+North Dakota,2013,71.89
+North Dakota,2014,71.74
+North Dakota,2015,70.75
+North Dakota,2016,70.72
+North Dakota,2017,70.62
+North Dakota,2018,69.96
+North Dakota,2019,69.94
+North Dakota,2020,68.99
+North Dakota,2021,68.43
+North Dakota,2022,68.85
+North Dakota,2023,68.99
+Ohio,2000,67.04
+Ohio,2001,67.21
+Ohio,2002,66.98
+Ohio,2003,67.03
+Ohio,2004,66.59
+Ohio,2005,66.65
+Ohio,2006,67.26
+Ohio,2007,67.59
+Ohio,2008,67.22
+Ohio,2009,66.04
+Ohio,2010,65.19
+Ohio,2011,64.13
+Ohio,2012,63.28
+Ohio,2013,62.94
+Ohio,2014,62.79
+Ohio,2015,62.57
+Ohio,2016,62.81
+Ohio,2017,63.0
+Ohio,2018,62.78
+Ohio,2019,63.23
+Ohio,2020,61.54
+Ohio,2021,61.5
+Ohio,2022,61.66
+Ohio,2023,62.12
+Oklahoma,2000,64.2
+Oklahoma,2001,64.49
+Oklahoma,2002,64.56
+Oklahoma,2003,64.13
+Oklahoma,2004,64.03
+Oklahoma,2005,64.33
+Oklahoma,2006,63.68
+Oklahoma,2007,63.36
+Oklahoma,2008,63.48
+Oklahoma,2009,63.64
+Oklahoma,2010,62.28
+Oklahoma,2011,61.63
+Oklahoma,2012,62.11
+Oklahoma,2013,61.62
+Oklahoma,2014,61.02
+Oklahoma,2015,61.66
+Oklahoma,2016,61.18
+Oklahoma,2017,61.12
+Oklahoma,2018,61.19
+Oklahoma,2019,61.16
+Oklahoma,2020,60.75
+Oklahoma,2021,61.0
+Oklahoma,2022,61.52
+Oklahoma,2023,62.84
+Oregon,2000,68.63
+Oregon,2001,67.84
+Oregon,2002,67.47
+Oregon,2003,66.98
+Oregon,2004,66.33
+Oregon,2005,65.51
+Oregon,2006,65.4
+Oregon,2007,65.37
+Oregon,2008,65.7
+Oregon,2009,65.31
+Oregon,2010,65.42
+Oregon,2011,64.92
+Oregon,2012,63.35
+Oregon,2013,61.64
+Oregon,2014,61.66
+Oregon,2015,61.58
+Oregon,2016,62.27
+Oregon,2017,62.4
+Oregon,2018,61.77
+Oregon,2019,61.49
+Oregon,2020,61.33
+Oregon,2021,61.94
+Oregon,2022,62.35
+Oregon,2023,62.3
+Pennsylvania,2000,64.41
+Pennsylvania,2001,64.96
+Pennsylvania,2002,65.02
+Pennsylvania,2003,64.08
+Pennsylvania,2004,64.36
+Pennsylvania,2005,64.48
+Pennsylvania,2006,64.47
+Pennsylvania,2007,64.58
+Pennsylvania,2008,65.14
+Pennsylvania,2009,64.29
+Pennsylvania,2010,63.15
+Pennsylvania,2011,63.01
+Pennsylvania,2012,63.43
+Pennsylvania,2013,63.02
+Pennsylvania,2014,62.6
+Pennsylvania,2015,62.89
+Pennsylvania,2016,63.15
+Pennsylvania,2017,62.68
+Pennsylvania,2018,62.68
+Pennsylvania,2019,63.1
+Pennsylvania,2020,62.25
+Pennsylvania,2021,61.32
+Pennsylvania,2022,61.65
+Pennsylvania,2023,62.19
+Rhode Island,2000,66.88
+Rhode Island,2001,66.11
+Rhode Island,2002,66.42
+Rhode Island,2003,67.14
+Rhode Island,2004,66.34
+Rhode Island,2005,67.3
+Rhode Island,2006,68.29
+Rhode Island,2007,68.27
+Rhode Island,2008,67.88
+Rhode Island,2009,67.7
+Rhode Island,2010,67.78
+Rhode Island,2011,66.62
+Rhode Island,2012,66.1
+Rhode Island,2013,65.68
+Rhode Island,2014,65.19
+Rhode Island,2015,64.8
+Rhode Island,2016,64.42
+Rhode Island,2017,64.48
+Rhode Island,2018,64.45
+Rhode Island,2019,64.36
+Rhode Island,2020,63.66
+Rhode Island,2021,63.88
+Rhode Island,2022,63.72
+Rhode Island,2023,63.86
+South Carolina,2000,64.99
+South Carolina,2001,63.32
+South Carolina,2002,62.83
+South Carolina,2003,63.45
+South Carolina,2004,63.93
+South Carolina,2005,63.72
+South Carolina,2006,64.67
+South Carolina,2007,63.65
+South Carolina,2008,62.6
+South Carolina,2009,61.68
+South Carolina,2010,60.72
+South Carolina,2011,60.34
+South Carolina,2012,59.82
+South Carolina,2013,59.3
+South Carolina,2014,59.1
+South Carolina,2015,59.28
+South Carolina,2016,58.77
+South Carolina,2017,58.17
+South Carolina,2018,57.94
+South Carolina,2019,58.33
+South Carolina,2020,57.84
+South Carolina,2021,57.68
+South Carolina,2022,57.69
+South Carolina,2023,58.11
+South Dakota,2000,72.57
+South Dakota,2001,72.94
+South Dakota,2002,73.09
+South Dakota,2003,73.32
+South Dakota,2004,73.21
+South Dakota,2005,72.98
+South Dakota,2006,72.64
+South Dakota,2007,72.25
+South Dakota,2008,71.84
+South Dakota,2009,72.02
+South Dakota,2010,71.48
+South Dakota,2011,71.04
+South Dakota,2012,70.31
+South Dakota,2013,69.78
+South Dakota,2014,69.78
+South Dakota,2015,69.81
+South Dakota,2016,69.62
+South Dakota,2017,69.33
+South Dakota,2018,69.28
+South Dakota,2019,69.52
+South Dakota,2020,68.96
+South Dakota,2021,68.73
+South Dakota,2022,68.35
+South Dakota,2023,68.19
+Tennessee,2000,65.29
+Tennessee,2001,64.92
+Tennessee,2002,65.17
+Tennessee,2003,64.67
+Tennessee,2004,63.73
+Tennessee,2005,62.84
+Tennessee,2006,64.15
+Tennessee,2007,63.93
+Tennessee,2008,63.51
+Tennessee,2009,62.53
+Tennessee,2010,62.78
+Tennessee,2011,62.7
+Tennessee,2012,61.78
+Tennessee,2013,60.93
+Tennessee,2014,59.72
+Tennessee,2015,59.67
+Tennessee,2016,60.11
+Tennessee,2017,60.42
+Tennessee,2018,60.96
+Tennessee,2019,61.84
+Tennessee,2020,60.49
+Tennessee,2021,60.48
+Tennessee,2022,60.45
+Tennessee,2023,59.93
+Texas,2000,68.42
+Texas,2001,68.03
+Texas,2002,68.02
+Texas,2003,67.91
+Texas,2004,67.3
+Texas,2005,67.26
+Texas,2006,66.69
+Texas,2007,65.82
+Texas,2008,65.87
+Texas,2009,65.91
+Texas,2010,65.96
+Texas,2011,65.86
+Texas,2012,65.42
+Texas,2013,65.17
+Texas,2014,64.83
+Texas,2015,63.8
+Texas,2016,63.77
+Texas,2017,63.76
+Texas,2018,63.95
+Texas,2019,63.97
+Texas,2020,63.01
+Texas,2021,63.65
+Texas,2022,64.17
+Texas,2023,64.66
+Utah,2000,72.01
+Utah,2001,71.7
+Utah,2002,71.27
+Utah,2003,70.94
+Utah,2004,71.14
+Utah,2005,71.92
+Utah,2006,72.41
+Utah,2007,72.58
+Utah,2008,71.47
+Utah,2009,70.5
+Utah,2010,68.83
+Utah,2011,67.6
+Utah,2012,66.73
+Utah,2013,67.29
+Utah,2014,67.59
+Utah,2015,68.04
+Utah,2016,68.5
+Utah,2017,68.85
+Utah,2018,68.54
+Utah,2019,68.5
+Utah,2020,68.07
+Utah,2021,68.12
+Utah,2022,68.81
+Utah,2023,69.13
+Vermont,2000,70.52
+Vermont,2001,70.62
+Vermont,2002,71.02
+Vermont,2003,70.91
+Vermont,2004,70.53
+Vermont,2005,70.52
+Vermont,2006,71.08
+Vermont,2007,70.37
+Vermont,2008,70.2
+Vermont,2009,71.29
+Vermont,2010,70.77
+Vermont,2011,69.95
+Vermont,2012,69.21
+Vermont,2013,68.35
+Vermont,2014,67.9
+Vermont,2015,67.33
+Vermont,2016,67.17
+Vermont,2017,67.18
+Vermont,2018,66.92
+Vermont,2019,66.33
+Vermont,2020,63.44
+Vermont,2021,62.07
+Vermont,2022,63.2
+Vermont,2023,64.33
+Virginia,2000,68.1
+Virginia,2001,68.42
+Virginia,2002,68.45
+Virginia,2003,68.17
+Virginia,2004,67.67
+Virginia,2005,68.26
+Virginia,2006,68.58
+Virginia,2007,68.9
+Virginia,2008,69.56
+Virginia,2009,68.87
+Virginia,2010,67.41
+Virginia,2011,67.12
+Virginia,2012,66.62
+Virginia,2013,66.34
+Virginia,2014,65.99
+Virginia,2015,65.0
+Virginia,2016,64.88
+Virginia,2017,65.42
+Virginia,2018,65.38
+Virginia,2019,65.69
+Virginia,2020,64.17
+Virginia,2021,63.53
+Virginia,2022,64.83
+Virginia,2023,65.95
+Washington,2000,68.65
+Washington,2001,67.47
+Washington,2002,67.2
+Washington,2003,67.31
+Washington,2004,67.42
+Washington,2005,67.78
+Washington,2006,67.73
+Washington,2007,67.86
+Washington,2008,67.95
+Washington,2009,68.26
+Washington,2010,67.09
+Washington,2011,65.63
+Washington,2012,64.7
+Washington,2013,63.32
+Washington,2014,63.07
+Washington,2015,63.12
+Washington,2016,63.54
+Washington,2017,63.83
+Washington,2018,64.34
+Washington,2019,65.49
+Washington,2020,63.93
+Washington,2021,63.21
+Washington,2022,63.92
+Washington,2023,64.06
+West Virginia,2000,55.82
+West Virginia,2001,55.73
+West Virginia,2002,55.62
+West Virginia,2003,54.96
+West Virginia,2004,54.76
+West Virginia,2005,55.04
+West Virginia,2006,55.49
+West Virginia,2007,55.29
+West Virginia,2008,55.23
+West Virginia,2009,55.28
+West Virginia,2010,54.69
+West Virginia,2011,54.29
+West Virginia,2012,54.41
+West Virginia,2013,53.92
+West Virginia,2014,53.76
+West Virginia,2015,53.57
+West Virginia,2016,53.31
+West Virginia,2017,53.54
+West Virginia,2018,54.41
+West Virginia,2019,54.74
+West Virginia,2020,53.83
+West Virginia,2021,53.81
+West Virginia,2022,54.54
+West Virginia,2023,55.11
+Wisconsin,2000,73.0
+Wisconsin,2001,73.07
+Wisconsin,2002,72.37
+Wisconsin,2003,72.35
+Wisconsin,2004,71.42
+Wisconsin,2005,70.65
+Wisconsin,2006,70.91
+Wisconsin,2007,70.82
+Wisconsin,2008,70.56
+Wisconsin,2009,70.48
+Wisconsin,2010,69.43
+Wisconsin,2011,68.93
+Wisconsin,2012,68.53
+Wisconsin,2013,68.37
+Wisconsin,2014,68.0
+Wisconsin,2015,67.83
+Wisconsin,2016,68.11
+Wisconsin,2017,68.06
+Wisconsin,2018,67.39
+Wisconsin,2019,66.77
+Wisconsin,2020,66.1
+Wisconsin,2021,65.92
+Wisconsin,2022,65.21
+Wisconsin,2023,65.44
+Wyoming,2000,71.33
+Wyoming,2001,71.6
+Wyoming,2002,71.12
+Wyoming,2003,71.26
+Wyoming,2004,71.08
+Wyoming,2005,71.49
+Wyoming,2006,71.84
+Wyoming,2007,71.89
+Wyoming,2008,71.75
+Wyoming,2009,71.17
+Wyoming,2010,70.33
+Wyoming,2011,69.78
+Wyoming,2012,68.83
+Wyoming,2013,67.63
+Wyoming,2014,67.59
+Wyoming,2015,67.03
+Wyoming,2016,66.68
+Wyoming,2017,65.99
+Wyoming,2018,65.73
+Wyoming,2019,65.7
+Wyoming,2020,65.26
+Wyoming,2021,63.61
+Wyoming,2022,63.88
+Wyoming,2023,63.72
